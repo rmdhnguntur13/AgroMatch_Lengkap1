@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekomendasi Tanaman — AgroMatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">🌱 AgroMatch</a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <div class="menu"><a href="index.html">Home</a><a href="analisis.html">Analisis</a><a class="active" href="rekomendasi.html">Rekomendasi</a></div>
+  </nav>
+  <main class="page-wrap">
+    <header class="page-heading"><span class="eyebrow">REKOMENDASI AWAL</span><h1>Tanaman yang Cocok untuk Rencanamu</h1><p>Masukkan lokasi dan bulan mulai tanam. AgroMatch akan menampilkan perbandingan skor simulasi dan mencoba mengambil prakiraan cuaca.</p></header>
+    <section class="panel">
+      <form id="form-rekomendasi" class="form-grid two-cols">
+        <div class="field"><label for="lokasi-rekomendasi">Lokasi</label><input id="lokasi-rekomendasi" name="lokasi" placeholder="Contoh: Bogor, Jawa Barat" required><small>Gunakan nama kecamatan/kota/kabupaten yang cukup spesifik.</small></div>
+        <div class="field"><label for="bulan-rekomendasi">Bulan mulai tanam</label><select id="bulan-rekomendasi" name="bulan" required><option value="">Pilih bulan</option><option>Januari</option><option>Februari</option><option>Maret</option><option>April</option><option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option><option>September</option><option>Oktober</option><option>November</option><option>Desember</option></select></div>
+        <button class="button primary full-width" type="submit">Cari Rekomendasi →</button>
+      </form>
+    </section>
+    <section id="hasil-rekomendasi" class="results-stack" hidden aria-live="polite">
+      <div id="kartu-cuaca" class="panel weather-card" hidden></div>
+      <div class="panel"><span class="eyebrow">HASIL PERBANDINGAN</span><h2>Urutan Kecocokan Tanaman</h2><p class="muted">Skor menggunakan kriteria demo dan kecocokan bulan tanam. Data prakiraan cuaca ditampilkan terpisah dan belum menjadi bagian dari skor.</p><div id="daftar-rekomendasi" class="recommendation-list"></div><div id="grafik-perbandingan" class="chart-list"></div></div>
+      <p class="disclaimer">Penting: ini prototipe edukasi. Skor tidak tervalidasi untuk keputusan budidaya. Periksa data iklim jangka panjang, kondisi tanah, varietas, dan rekomendasi penyuluh setempat sebelum menanam.</p>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">🌱 AgroMatch</a><p>Kenali potensi lahan, rencanakan budidaya.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

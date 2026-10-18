@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisis Tanaman — AgroMatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">🌱 AgroMatch</a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <div class="menu"><a href="index.html">Home</a><a class="active" href="analisis.html">Analisis</a><a href="rekomendasi.html">Rekomendasi</a></div>
+  </nav>
+  <main class="page-wrap">
+    <header class="page-heading"><span class="eyebrow">ANALISIS KESESUAIAN</span><h1>Analisis Kesesuaian Tanaman</h1><p>Masukkan lokasi dan tanaman untuk melihat simulasi kecocokan berdasarkan parameter lingkungan.</p></header>
+    <section class="panel">
+      <form id="form-analisis" class="form-grid">
+        <div class="field"><label for="lokasi">Lokasi</label><input id="lokasi" name="lokasi" placeholder="Contoh: Bogor" required><small>Versi demo mendukung Bogor, Jakarta, dan Bandung.</small></div>
+        <div class="field"><label for="tanaman">Tanaman</label><select id="tanaman" name="tanaman" required><option value="">Pilih tanaman</option><option>Cabai</option><option>Jagung</option><option>Ubi Jalar</option><option>Kedelai</option></select></div>
+        <div class="field"><label for="bulan">Bulan mulai tanam</label><select id="bulan" name="bulan" required><option value="">Pilih bulan</option><option>Januari</option><option>Februari</option><option>Maret</option><option>April</option><option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option><option>September</option><option>Oktober</option><option>November</option><option>Desember</option></select></div>
+        <button class="button primary full-width" type="submit">Analisis Kecocokan</button>
+      </form>
+    </section>
+    <section id="hasil" class="panel result-panel" hidden aria-live="polite">
+      <div class="result-top"><div><span class="eyebrow">HASIL SIMULASI</span><h2 id="hasil-tanaman">—</h2><p id="hasil-lokasi">—</p></div><div id="hasil-skor" class="score-circle">—%</div></div>
+      <div id="hasil-status" class="status-pill">Menunggu hasil</div>
+      <p id="hasil-keterangan" class="muted"></p>
+      <h3>Rincian parameter</h3>
+      <div id="faktor-analisis" class="factor-list"></div>
+      <p class="disclaimer">Skor ini merupakan simulasi dengan data contoh, bukan hasil pengukuran lahan atau validasi agronomis.</p>
+    </section>
+    <section id="panel-riwayat" class="panel">
+      <div class="history-heading"><div><span class="eyebrow">TERSIMPAN DI PERANGKAT INI</span><h2>Riwayat Analisis</h2></div><button id="hapus-riwayat" class="button secondary small-button" type="button">Hapus Riwayat</button></div>
+      <div id="daftar-riwayat" class="history-list"><p class="muted">Belum ada riwayat analisis.</p></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="index.html">🌱 AgroMatch</a><p>Prototipe pendukung keputusan pertanian.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
