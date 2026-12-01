@@ -213,3 +213,137 @@ function hapusRiwayat() {
   localStorage.removeItem(STORAGE_KEY);
   renderRiwayat();
 }
+
+// ===================================
+// TEST DATABASE IKLIM AGROMATCH
+// ===================================
+
+async function tesDataIklim() {
+    try {
+        const response = await fetch("./data/iklim/32.01.csv");
+
+        if (!response.ok) {
+            throw new Error("File CSV tidak ditemukan");
+        }
+
+        const csv = await response.text();
+
+        console.log("Data iklim berhasil dibaca!");
+        console.log(csv.slice(0, 1000));
+
+    } catch (error) {
+        console.error("Gagal membaca data:", error);
+    }
+}
+
+
+// Mengubah teks CSV menjadi kumpulan data
+function parseCSV(csvText) {
+  const lines = csvText.trim().split(/\r?\n/);
+
+  const headers = lines[0].split(",").map(h => h.trim());
+
+  const data = lines.slice(1).map(line => {
+    const values = line.split(",");
+    const row = {};
+
+    headers.forEach((header, index) => {
+      row[header] = values[index]?.trim();
+    });
+
+    return row;
+  });
+
+  return data;
+}
+
+// Membaca dan mengolah data iklim Kabupaten Bogor
+async function tesOlahDataIklim() {
+  try {
+    const response = await fetch("./data/iklim/32.01.csv");
+
+    if (!response.ok) {
+      throw new Error("CSV tidak ditemukan");
+    }
+
+    const csvText = await response.text();
+    const dataIklim = parseCSV(csvText);
+
+    console.log("Data berhasil diolah!");
+    console.log("Jumlah data:", dataIklim.length);
+    console.log("Data pertama:", dataIklim[0]);
+    console.log("Data terakhir:", dataIklim[dataIklim.length - 1]);
+
+  } catch (error) {
+    console.error("Gagal mengolah data:", error);
+  }
+}
+
+
+// ==========================================
+// DAFTAR WILAYAH DAN FILE DATA IKLIM
+// ==========================================
+
+const DAFTAR_WILAYAH = {
+  "Kab. Bogor": "32.01.csv",
+  "Kab. Cianjur": "32.02.csv",
+  "Kab. Bandung": "32.03.csv",
+  "Kab. Bandung Barat": "32.04.csv",
+  "Kab. Bekasi": "32.05.csv",
+  "Kab. Ciamis": "32.06.csv",
+  "Kab. Cirebon": "32.07.csv",
+  "Kab. Garut": "32.08.csv",
+  "Kab. Indramayu": "32.09.csv",
+  "Kab. Karawang": "32.10.csv",
+  "Kab. Kuningan": "32.11.csv",
+  "Kab. Majalengka": "32.12.csv",
+  "Kab. Pangandaran": "32.13.csv",
+  "Kab. Purwakarta": "32.14.csv",
+  "Kab. Subang": "32.15.csv",
+  "Kab. Sukabumi": "32.16.csv",
+  "Kab. Sumedang": "32.17.csv",
+  "Kab. Tasikmalaya": "32.18.csv",
+  "Kota Bandung": "32.19.csv",
+  "Kota Banjar": "32.20.csv",
+  "Kota Bekasi": "32.21.csv",
+  "Kota Bogor": "32.22.csv",
+  "Kota Cimahi": "32.23.csv",
+  "Kota Cirebon": "32.24.csv",
+  "Kota Depok": "32.25.csv",
+  "Kota Sukabumi": "32.26.csv",
+  "Kota Tasikmalaya": "32.27.csv"
+};
+
+
+// ==========================================
+// MEMBACA DATA IKLIM BERDASARKAN NAMA WILAYAH
+// ==========================================
+
+async function ambilDataIklimWilayah(namaWilayah) {
+  try {
+    const namaFile = DAFTAR_WILAYAH[namaWilayah];
+
+    if (!namaFile) {
+      throw new Error("Nama wilayah tidak terdaftar");
+    }
+
+    const response = await fetch(`./data/iklim/${namaFile}`);
+
+    if (!response.ok) {
+      throw new Error(`File ${namaFile} tidak ditemukan`);
+    }
+
+    const csvText = await response.text();
+    const data = parseCSV(csvText);
+
+    console.log("Wilayah:", namaWilayah);
+    console.log("File:", namaFile);
+    console.log("Jumlah data:", data.length);
+
+    return data;
+
+  } catch (error) {
+    console.error("Gagal memuat data:", error);
+    return [];
+  }
+}
