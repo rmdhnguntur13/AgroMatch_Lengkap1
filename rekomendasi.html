@@ -10,170 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
-    <style>
-        .rekomendasi-container {
-            max-width: 1100px;
-            margin: 40px auto;
-            padding: 20px;
-        }
 
-        .form-rekomendasi {
-            background: white;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-            display: grid;
-            grid-template-columns: 1fr 1fr auto;
-            gap: 18px;
-            align-items: end;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .form-group label {
-            font-weight: 600;
-        }
-
-        .form-group select {
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            font-size: 15px;
-        }
-
-        .btn-rekomendasi {
-            padding: 13px 22px;
-            border: none;
-            border-radius: 8px;
-            background: #26734d;
-            color: white;
-            font-weight: 600;
-            cursor: pointer;
-        }
-
-        .btn-rekomendasi:hover {
-            background: #195b3b;
-        }
-
-        .hasil-rekomendasi {
-            margin-top: 30px;
-        }
-
-        .hasil-utama {
-            background: white;
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-        }
-
-        .tanggal-rekomendasi {
-            background: #edf7f0;
-            padding: 22px;
-            margin: 20px 0;
-            border-radius: 12px;
-            text-align: center;
-        }
-
-        .tanggal-rekomendasi h1 {
-            color: #26734d;
-            font-size: 35px;
-            margin: 10px 0;
-        }
-
-        .detail-hasil {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .detail-item {
-            background: #f7f9f7;
-            padding: 17px;
-            border-radius: 10px;
-        }
-
-        .detail-item span {
-            display: block;
-            color: #666;
-            font-size: 13px;
-            margin-bottom: 8px;
-        }
-
-        .detail-item strong {
-            font-size: 18px;
-            color: #26734d;
-        }
-
-        .alternatif-tanam {
-            background: white;
-            padding: 25px;
-            margin-top: 25px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-        }
-
-        .tabel-alternatif {
-            overflow-x: auto;
-        }
-
-        .tabel-alternatif table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-        }
-
-        .tabel-alternatif th,
-        .tabel-alternatif td {
-            padding: 12px;
-            border-bottom: 1px solid #eee;
-            text-align: center;
-            white-space: nowrap;
-        }
-
-        .tabel-alternatif th {
-            background: #edf7f0;
-            color: #26734d;
-        }
-
-        .catatan-simulasi {
-            background: #fff8e8;
-            border-left: 4px solid #d9a441;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 20px;
-            line-height: 1.6;
-            font-size: 14px;
-        }
-
-        .pesan-kosong {
-            background: white;
-            padding: 25px;
-            text-align: center;
-            border-radius: 12px;
-            color: #666;
-        }
-
-        @media (max-width: 750px) {
-            .form-rekomendasi {
-                grid-template-columns: 1fr;
-            }
-
-            .detail-hasil {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 420px) {
-            .detail-hasil {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 
 <body class="recommendation-page">
@@ -267,6 +104,20 @@
       <span>WEST JAVA, INDONESIA</span>
     </div>
   </footer>
+
+    <script>
+      // Navigasi responsif untuk halaman Rekomendasi
+      document.addEventListener("DOMContentLoaded", function () {
+        const toggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".menu");
+        if (toggle && menu) {
+          toggle.addEventListener("click", function () {
+            menu.classList.toggle("active");
+            toggle.setAttribute("aria-expanded", menu.classList.contains("active") ? "true" : "false");
+          });
+        }
+      });
+    </script>
 
     <!-- SCRIPT REKOMENDASI -->
     <script>
