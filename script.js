@@ -1547,13 +1547,22 @@ function tampilkanHasilAnalisis(
     </p>
   `;
 
-  faktorAnalisis.innerHTML =
-    tabelKesesuaian +
-    tabelTanah +
-    tabelSiklus +
-    tabelDetailSiklus +
-    tabelStatistik +
-    tabelBulanan;
+  faktorAnalisis.innerHTML = [
+    ["01", "Kesesuaian agroklimat", tabelKesesuaian],
+    ["02", "Kondisi tanah dan elevasi", tabelTanah],
+    ["03", "Ringkasan siklus tanam", tabelSiklus],
+    ["04", "Rincian setiap tahun", tabelDetailSiklus],
+    ["05", "Statistik iklim keseluruhan", tabelStatistik],
+    ["06", "Pola klimatologi bulanan", tabelBulanan]
+  ].map(([nomor, judul, konten]) => `
+    <section class="result-block">
+      <div class="result-block-heading">
+        <span>${nomor}</span>
+        <div><h3>${judul}</h3></div>
+      </div>
+      <div class="result-block-content">${konten}</div>
+    </section>
+  `).join("");
 }
 
 
