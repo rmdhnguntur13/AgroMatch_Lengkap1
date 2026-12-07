@@ -5583,3 +5583,221 @@ body.recommendation-page .tanggal-rekomendasi {
     background-attachment: scroll;
   }
 }
+
+
+/* =========================================
+   ANALYSIS RESULTS — CLEAN REPORT LAYOUT
+   ========================================= */
+body.analysis-page .result-panel {
+  padding: clamp(20px,3vw,34px);
+  margin-top: 26px;
+  border-radius: 16px;
+}
+body.analysis-page .result-panel > .analysis-section-heading {
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #dce2d8;
+}
+body.analysis-page .result-panel > .analysis-section-heading h2 {
+  margin: 5px 0 7px;
+  font-size: clamp(1.45rem,2.3vw,1.9rem);
+}
+body.analysis-page .result-panel > .analysis-section-heading p {
+  max-width: 650px;
+  margin: 0;
+  font-size: .9rem;
+}
+body.analysis-page .result-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 20px 22px;
+  margin-bottom: 14px;
+  border: 1px solid #d6dfd3;
+  border-radius: 13px;
+  background: linear-gradient(120deg,#e9eee5 0%,#f3f3eb 100%);
+}
+body.analysis-page .result-top h2 {
+  margin: 0 0 5px;
+  font-size: clamp(1.35rem,2vw,1.7rem);
+  line-height: 1.2;
+}
+body.analysis-page .result-top p {
+  margin: 0;
+  color: #617064;
+  font-size: .9rem;
+}
+body.analysis-page .score-circle {
+  flex: 0 0 auto;
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  border: 5px solid #cbd8c6;
+  border-radius: 50%;
+  background: #31563e;
+  color: #fff !important;
+  font: 800 1.08rem/1.1 'Manrope',sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(40,68,47,.13);
+}
+body.analysis-page .status-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 6px 12px;
+  margin: 0 0 12px;
+  border: 1px solid #cbdcc9;
+  border-radius: 999px;
+  background: #e5eee2;
+  color: #31583d;
+  font-size: .78rem;
+  font-weight: 800;
+}
+body.analysis-page #hasil-keterangan {
+  margin: 0 0 22px;
+  color: #536458;
+  font-size: .9rem;
+  line-height: 1.8;
+}
+body.analysis-page #hasil-keterangan strong {
+  color: #2d4938;
+  font-weight: 750;
+}
+body.analysis-page .analysis-result-divider { display: none; }
+body.analysis-page #faktor-analisis {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+body.analysis-page .result-block {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dce2d8;
+  border-radius: 12px;
+  background: #fbfbf6;
+}
+body.analysis-page .result-block-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  border-bottom: 1px solid #dce2d8;
+  background: #edf0e8;
+}
+body.analysis-page .result-block-heading > span {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #31563e;
+  color: #f6f6ef;
+  font: 800 .72rem 'Manrope',sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+body.analysis-page .result-block-heading h3 {
+  margin: 0;
+  color: #2b4635;
+  font: 800 1rem/1.35 'Manrope',sans-serif;
+  letter-spacing: -.02em;
+}
+body.analysis-page .result-block-content {
+  padding: 17px 18px 18px;
+}
+body.analysis-page .result-block-content > h3 {
+  display: none;
+}
+body.analysis-page .result-block-content .table-responsive {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0;
+  border: 1px solid #e0e5dc;
+  border-radius: 9px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+body.analysis-page .result-block-content table {
+  width: 100%;
+  min-width: 570px;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fffefa;
+  font-size: .84rem;
+  line-height: 1.5;
+}
+body.analysis-page .result-block-content th {
+  padding: 12px 14px;
+  background: #e9eee5;
+  color: #344f3b;
+  font: 750 .76rem/1.4 'DM Sans',sans-serif;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid #d7dfd4;
+}
+body.analysis-page .result-block-content td {
+  padding: 11px 14px;
+  color: #48594d;
+  border-bottom: 1px solid #edf0e9;
+  vertical-align: top;
+}
+body.analysis-page .result-block-content tbody tr:last-child td {
+  border-bottom: 0;
+}
+body.analysis-page .result-block-content tbody tr:nth-child(even) td {
+  background: #f7f8f2;
+}
+body.analysis-page .result-block-content td:last-child {
+  color: #304c38;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+body.analysis-page .result-block-content > p:not(.disclaimer) {
+  display: inline-block;
+  margin: 12px 12px 0 0;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #edf1e9;
+  color: #46594a;
+  font-size: .82rem;
+}
+body.analysis-page .result-block-content > p strong {
+  color: #2c4b36;
+}
+body.analysis-page .result-block-content .disclaimer {
+  margin: 13px 0 0;
+  padding: 11px 13px;
+  border: 0;
+  border-left: 3px solid #9aab91;
+  border-radius: 0 7px 7px 0;
+  background: #f0f2eb;
+  color: #68766a;
+  font-size: .76rem;
+  line-height: 1.6;
+}
+@media (max-width: 700px) {
+  body.analysis-page .result-panel { padding: 18px 14px; }
+  body.analysis-page .result-top {
+    align-items: flex-start;
+    padding: 15px;
+    gap: 12px;
+  }
+  body.analysis-page .score-circle {
+    width: 68px;
+    height: 68px;
+    font-size: .9rem;
+    border-width: 4px;
+  }
+  body.analysis-page #hasil-keterangan { font-size: .84rem; }
+  body.analysis-page #faktor-analisis { gap: 13px; }
+  body.analysis-page .result-block-heading { padding: 12px 13px; }
+  body.analysis-page .result-block-content { padding: 12px; }
+  body.analysis-page .result-block-content table { font-size: .78rem; }
+  body.analysis-page .result-block-content th,
+  body.analysis-page .result-block-content td { padding: 9px 10px; }
+}
