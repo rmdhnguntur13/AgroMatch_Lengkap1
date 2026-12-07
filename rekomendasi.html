@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rekomendasi Waktu Tanam | AgroMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <style>
@@ -173,83 +176,97 @@
     </style>
 </head>
 
-<body>
+<body class="recommendation-page">
+  <nav class="navbar">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span>
+    </a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <div class="menu">
+      <a href="index.html">Beranda</a>
+      <a href="analisis.html">Analisis</a>
+      <a class="active" href="rekomendasi.html">Rekomendasi</a>
+      <a class="nav-cta" href="#form-rekomendasi">Mulai eksplorasi <span>↗</span></a>
+    </div>
+  </nav>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">AgroMatch</a>
-
-            <div class="nav-links">
-                <a href="index.html">Beranda</a>
-                <a href="analisis.html">Analisis</a>
-                <a href="rekomendasi.html" class="active">Rekomendasi</a>
-            </div>
-        </nav>
+  <main class="recommendation-wrap">
+    <header class="recommendation-hero">
+      <div class="recommendation-hero-content">
+        <span class="recommendation-eyebrow">AGROMATCH — PLANTING SIMULATION</span>
+        <h1>Menentukan Waktu,<br><em>Memahami Kebutuhan Air.</em></h1>
+        <p>Temukan waktu tanam potensial berdasarkan simulasi kebutuhan air tanaman dan kondisi iklim historis di wilayah Jawa Barat.</p>
+        <a href="#form-rekomendasi" class="recommendation-cta">Cari Rekomendasi <span>↘</span></a>
+      </div>
+      <div class="recommendation-hero-image">
+        <div class="recommendation-image-caption">
+          <span>PLANTING TIME SIMULATION</span>
+          <strong>Jawa Barat, Indonesia</strong>
+        </div>
+      </div>
     </header>
 
-    <!-- KONTEN UTAMA -->
-    <main class="rekomendasi-container">
+    <section class="recommendation-intro">
+      <span class="eyebrow">01 / INPUT SIMULASI</span>
+      <h2>Temukan periode tanam potensial.</h2>
+      <p>Pilih wilayah dan komoditas untuk melihat hasil simulasi berdasarkan data iklim historis.</p>
+    </section>
 
-        <section class="judul-halaman">
-            <h1>Rekomendasi Waktu Tanam</h1>
-            <p>
-                Temukan waktu tanam berdasarkan hasil simulasi
-                kebutuhan air tanaman dan kondisi iklim historis
-                di wilayah Jawa Barat.
-            </p>
-        </section>
+    <form id="form-rekomendasi" class="recommendation-form">
+      <div class="form-group">
+        <label for="lokasi-rekomendasi">Kabupaten/Kota</label>
+        <select id="lokasi-rekomendasi" required>
+          <option value="">Memuat wilayah...</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="tanaman-rekomendasi">Komoditas Tanaman</label>
+        <select id="tanaman-rekomendasi" required>
+          <option value="">Pilih tanaman</option>
+          <option value="Cabai">Cabai</option>
+          <option value="Jagung">Jagung</option>
+          <option value="Kentang">Kentang</option>
+          <option value="Tomat">Tomat</option>
+          <option value="Kubis">Kubis</option>
+          <option value="Wortel">Wortel</option>
+          <option value="Padi">Padi</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-rekomendasi">Cari Rekomendasi <span>↗</span></button>
+    </form>
 
-        <!-- FORM -->
-        <form id="form-rekomendasi" class="form-rekomendasi">
+    <section class="recommendation-results-section">
+      <div class="analysis-section-heading">
+        <div>
+          <span class="eyebrow">02 / HASIL SIMULASI</span>
+          <h2>Hasil Rekomendasi</h2>
+          <p>Periode tanam utama dan alternatif berdasarkan hasil perhitungan.</p>
+        </div>
+      </div>
+      <section id="hasil-rekomendasi" class="hasil-rekomendasi">
+        <div class="pesan-kosong">Silakan pilih wilayah dan tanaman untuk melihat rekomendasi waktu tanam.</div>
+      </section>
+    </section>
+  </main>
 
-            <div class="form-group">
-                <label for="lokasi-rekomendasi">
-                    Kabupaten/Kota
-                </label>
-
-                <select id="lokasi-rekomendasi" required>
-                    <option value="">Memuat wilayah...</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="tanaman-rekomendasi">
-                    Komoditas Tanaman
-                </label>
-
-                <select id="tanaman-rekomendasi" required>
-                    <option value="">Pilih tanaman</option>
-                    <option value="Cabai">Cabai</option>
-                    <option value="Jagung">Jagung</option>
-                    <option value="Kentang">Kentang</option>
-                    <option value="Tomat">Tomat</option>
-                    <option value="Kubis">Kubis</option>
-                    <option value="Wortel">Wortel</option>
-                    <option value="Padi">Padi</option>
-                </select>
-            </div>
-
-            <button type="submit" class="btn-rekomendasi">
-                Cari Rekomendasi
-            </button>
-
-        </form>
-
-        <!-- HASIL -->
-        <section id="hasil-rekomendasi" class="hasil-rekomendasi">
-            <div class="pesan-kosong">
-                Silakan pilih wilayah dan tanaman untuk melihat
-                rekomendasi waktu tanam.
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 AgroMatch | Rekomendasi Berbasis Data Agroklimat</p>
-    </footer>
+  <footer class="modern-footer">
+    <div class="modern-footer-top">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span></a>
+        <p>Climate × Land × Crops</p>
+      </div>
+      <div class="modern-footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="analisis.html">Analisis</a>
+        <a href="rekomendasi.html">Rekomendasi</a>
+      </div>
+    </div>
+    <div class="modern-footer-bottom">
+      <span>© 2026 AgroMatch</span>
+      <span>AGRICULTURE INTELLIGENCE PLATFORM</span>
+      <span>WEST JAVA, INDONESIA</span>
+    </div>
+  </footer>
 
     <!-- SCRIPT REKOMENDASI -->
     <script>
