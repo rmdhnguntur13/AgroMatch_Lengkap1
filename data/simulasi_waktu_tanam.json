@@ -1,11 +1,13 @@
 {
   "metadata": {
-    "periode_data": "2000–2024",
+    "periode_data": "2000–2025",
     "jumlah_wilayah": 27,
     "jumlah_tanaman": 7,
     "metode": "Pemilihan DOY berdasarkan defisit iklim rata-rata terendah",
     "jumlah_rekomendasi": 189,
-    "jumlah_alternatif": 945
+    "jumlah_alternatif": 945,
+    "periode_simulasi_tanam": "2000–2024",
+    "catatan_periode": "Data iklim historis mencakup 2000–2025. Simulasi tahun tanam dibatasi sampai 2024 agar seluruh siklus pertumbuhan memiliki data harian yang lengkap."
   },
   "rekomendasi": [
     {
@@ -75,7 +77,7 @@
       "ETc_Rata_rata_mm": 387.6094383505297,
       "Hujan_Rata_rata_mm": 1451.5388,
       "Defisit_Rata_rata_mm": 49.76627143537581,
-      "Hari_Defisit_Rata_rata": 29.0,
+      "Hari_Defisit_Rata_rata": 29,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "7 Desember"
@@ -915,7 +917,7 @@
       "ETc_Rata_rata_mm": 418.2899865459118,
       "Hujan_Rata_rata_mm": 1348.934,
       "Defisit_Rata_rata_mm": 57.39107748242773,
-      "Hari_Defisit_Rata_rata": 31.0,
+      "Hari_Defisit_Rata_rata": 31,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "24 November"
@@ -1899,7 +1901,7 @@
       "ETc_Rata_rata_mm": 316.6911859117053,
       "Hujan_Rata_rata_mm": 1247.3536,
       "Defisit_Rata_rata_mm": 37.91606702919496,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "22 Desember"
@@ -1935,7 +1937,7 @@
       "ETc_Rata_rata_mm": 316.6911859117053,
       "Hujan_Rata_rata_mm": 1247.3536,
       "Defisit_Rata_rata_mm": 37.91606702919496,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "22 Desember"
@@ -2585,7 +2587,7 @@
       "ETc_Rata_rata_mm": 387.6094383505297,
       "Hujan_Rata_rata_mm": 1451.5388,
       "Defisit_Rata_rata_mm": 49.76627143537581,
-      "Hari_Defisit_Rata_rata": 29.0,
+      "Hari_Defisit_Rata_rata": 29,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "7 Desember"
@@ -2597,7 +2599,7 @@
       "ETc_Rata_rata_mm": 387.6572002278353,
       "Hujan_Rata_rata_mm": 1445.8712,
       "Defisit_Rata_rata_mm": 49.81242702219237,
-      "Hari_Defisit_Rata_rata": 29.0,
+      "Hari_Defisit_Rata_rata": 29,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "8 Desember"
@@ -2933,7 +2935,7 @@
       "ETc_Rata_rata_mm": 379.5626071677379,
       "Hujan_Rata_rata_mm": 1151.994,
       "Defisit_Rata_rata_mm": 49.05994947139514,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "9 Desember"
@@ -3113,7 +3115,7 @@
       "ETc_Rata_rata_mm": 379.5626071677379,
       "Hujan_Rata_rata_mm": 1151.994,
       "Defisit_Rata_rata_mm": 49.05994947139514,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "9 Desember"
@@ -3629,7 +3631,7 @@
       "ETc_Rata_rata_mm": 368.9433201310597,
       "Hujan_Rata_rata_mm": 1330.0148,
       "Defisit_Rata_rata_mm": 52.94488425382212,
-      "Hari_Defisit_Rata_rata": 30.0,
+      "Hari_Defisit_Rata_rata": 30,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 3,
       "Periode_Tanam": "24 November"
@@ -3881,7 +3883,7 @@
       "ETc_Rata_rata_mm": 390.5915614313287,
       "Hujan_Rata_rata_mm": 1285.224,
       "Defisit_Rata_rata_mm": 59.7178220441582,
-      "Hari_Defisit_Rata_rata": 32.0,
+      "Hari_Defisit_Rata_rata": 32,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "27 November"
@@ -4421,7 +4423,7 @@
       "ETc_Rata_rata_mm": 369.0899407005338,
       "Hujan_Rata_rata_mm": 1395.6176,
       "Defisit_Rata_rata_mm": 44.85967866076346,
-      "Hari_Defisit_Rata_rata": 27.0,
+      "Hari_Defisit_Rata_rata": 27,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "27 November"
@@ -4589,7 +4591,7 @@
       "ETc_Rata_rata_mm": 334.6319365854527,
       "Hujan_Rata_rata_mm": 1211.4496,
       "Defisit_Rata_rata_mm": 41.11178744252269,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 3,
       "Periode_Tanam": "21 Desember"
@@ -4721,7 +4723,7 @@
       "ETc_Rata_rata_mm": 388.4690932269092,
       "Hujan_Rata_rata_mm": 1395.6176,
       "Defisit_Rata_rata_mm": 49.33716186582526,
-      "Hari_Defisit_Rata_rata": 28.0,
+      "Hari_Defisit_Rata_rata": 28,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "27 November"
@@ -4769,7 +4771,7 @@
       "ETc_Rata_rata_mm": 334.6319365854527,
       "Hujan_Rata_rata_mm": 1211.4496,
       "Defisit_Rata_rata_mm": 41.11178744252269,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 3,
       "Periode_Tanam": "21 Desember"
@@ -4997,7 +4999,7 @@
       "ETc_Rata_rata_mm": 351.5737559709676,
       "Hujan_Rata_rata_mm": 1176.63,
       "Defisit_Rata_rata_mm": 44.87826086786639,
-      "Hari_Defisit_Rata_rata": 25.0,
+      "Hari_Defisit_Rata_rata": 25,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "25 November"
@@ -5177,7 +5179,7 @@
       "ETc_Rata_rata_mm": 351.5737559709676,
       "Hujan_Rata_rata_mm": 1176.63,
       "Defisit_Rata_rata_mm": 44.87826086786639,
-      "Hari_Defisit_Rata_rata": 25.0,
+      "Hari_Defisit_Rata_rata": 25,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "25 November"
@@ -5309,7 +5311,7 @@
       "ETc_Rata_rata_mm": 388.4401822755567,
       "Hujan_Rata_rata_mm": 1436.3264,
       "Defisit_Rata_rata_mm": 47.12357019354815,
-      "Hari_Defisit_Rata_rata": 27.0,
+      "Hari_Defisit_Rata_rata": 27,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 3,
       "Periode_Tanam": "26 November"
@@ -5537,7 +5539,7 @@
       "ETc_Rata_rata_mm": 409.9175702650911,
       "Hujan_Rata_rata_mm": 1381.4156,
       "Defisit_Rata_rata_mm": 51.4474946483804,
-      "Hari_Defisit_Rata_rata": 28.0,
+      "Hari_Defisit_Rata_rata": 28,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "8 Desember"
@@ -5573,7 +5575,7 @@
       "ETc_Rata_rata_mm": 409.9179130089447,
       "Hujan_Rata_rata_mm": 1377.5156,
       "Defisit_Rata_rata_mm": 51.53451388675523,
-      "Hari_Defisit_Rata_rata": 28.0,
+      "Hari_Defisit_Rata_rata": 28,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "9 Desember"
@@ -5777,7 +5779,7 @@
       "ETc_Rata_rata_mm": 431.1046011998922,
       "Hujan_Rata_rata_mm": 1366.3928,
       "Defisit_Rata_rata_mm": 52.49792543664775,
-      "Hari_Defisit_Rata_rata": 28.0,
+      "Hari_Defisit_Rata_rata": 28,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "29 November"
@@ -6785,7 +6787,7 @@
       "ETc_Rata_rata_mm": 418.2899865459118,
       "Hujan_Rata_rata_mm": 1348.934,
       "Defisit_Rata_rata_mm": 57.39107748242773,
-      "Hari_Defisit_Rata_rata": 31.0,
+      "Hari_Defisit_Rata_rata": 31,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "24 November"
@@ -8753,7 +8755,7 @@
       "ETc_Rata_rata_mm": 379.7622798180309,
       "Hujan_Rata_rata_mm": 1390.9616,
       "Defisit_Rata_rata_mm": 46.90616861956008,
-      "Hari_Defisit_Rata_rata": 27.0,
+      "Hari_Defisit_Rata_rata": 27,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "10 Desember"
@@ -9461,7 +9463,7 @@
       "ETc_Rata_rata_mm": 395.3815653507109,
       "Hujan_Rata_rata_mm": 1569.4952,
       "Defisit_Rata_rata_mm": 40.50611219523807,
-      "Hari_Defisit_Rata_rata": 24.0,
+      "Hari_Defisit_Rata_rata": 24,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "12 Desember"
@@ -9653,7 +9655,7 @@
       "ETc_Rata_rata_mm": 360.1453238581499,
       "Hujan_Rata_rata_mm": 1338.8972,
       "Defisit_Rata_rata_mm": 37.64502680134533,
-      "Hari_Defisit_Rata_rata": 21.0,
+      "Hari_Defisit_Rata_rata": 21,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "28 Desember"
@@ -9773,7 +9775,7 @@
       "ETc_Rata_rata_mm": 416.9817553055381,
       "Hujan_Rata_rata_mm": 1568.3176,
       "Defisit_Rata_rata_mm": 45.37440577244196,
-      "Hari_Defisit_Rata_rata": 25.0,
+      "Hari_Defisit_Rata_rata": 25,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "11 Desember"
@@ -9833,7 +9835,7 @@
       "ETc_Rata_rata_mm": 360.1453238581499,
       "Hujan_Rata_rata_mm": 1338.8972,
       "Defisit_Rata_rata_mm": 37.64502680134533,
-      "Hari_Defisit_Rata_rata": 21.0,
+      "Hari_Defisit_Rata_rata": 21,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "28 Desember"
@@ -10061,7 +10063,7 @@
       "ETc_Rata_rata_mm": 315.598786338187,
       "Hujan_Rata_rata_mm": 1245.3392,
       "Defisit_Rata_rata_mm": 37.90432649045781,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "21 Desember"
@@ -10241,7 +10243,7 @@
       "ETc_Rata_rata_mm": 315.598786338187,
       "Hujan_Rata_rata_mm": 1245.3392,
       "Defisit_Rata_rata_mm": 37.90432649045781,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "21 Desember"
@@ -10433,7 +10435,7 @@
       "ETc_Rata_rata_mm": 426.246818477262,
       "Hujan_Rata_rata_mm": 1344.988,
       "Defisit_Rata_rata_mm": 65.78598395380094,
-      "Hari_Defisit_Rata_rata": 34.0,
+      "Hari_Defisit_Rata_rata": 34,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "4 Desember"
@@ -11261,7 +11263,7 @@
       "ETc_Rata_rata_mm": 433.2210504245716,
       "Hujan_Rata_rata_mm": 1296.1,
       "Defisit_Rata_rata_mm": 55.70541207096261,
-      "Hari_Defisit_Rata_rata": 30.0,
+      "Hari_Defisit_Rata_rata": 30,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "1 Desember"
@@ -11597,7 +11599,7 @@
       "ETc_Rata_rata_mm": 349.2106420770114,
       "Hujan_Rata_rata_mm": 1497.394,
       "Defisit_Rata_rata_mm": 41.74416677159111,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "4 Desember"
@@ -11621,7 +11623,7 @@
       "ETc_Rata_rata_mm": 347.3246217035972,
       "Hujan_Rata_rata_mm": 1502.8556,
       "Defisit_Rata_rata_mm": 41.77000338940064,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "26 November"
@@ -11705,7 +11707,7 @@
       "ETc_Rata_rata_mm": 316.6911859117053,
       "Hujan_Rata_rata_mm": 1247.3536,
       "Defisit_Rata_rata_mm": 37.91606702919496,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "22 Desember"
@@ -11741,7 +11743,7 @@
       "ETc_Rata_rata_mm": 316.4543912303992,
       "Hujan_Rata_rata_mm": 1245.3392,
       "Defisit_Rata_rata_mm": 38.101071215413,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "21 Desember"
@@ -11753,7 +11755,7 @@
       "ETc_Rata_rata_mm": 317.1807068678843,
       "Hujan_Rata_rata_mm": 1247.3692,
       "Defisit_Rata_rata_mm": 38.13595292463594,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "24 Desember"
@@ -11885,7 +11887,7 @@
       "ETc_Rata_rata_mm": 316.6911859117053,
       "Hujan_Rata_rata_mm": 1247.3536,
       "Defisit_Rata_rata_mm": 37.91606702919496,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 1,
       "Periode_Tanam": "22 Desember"
@@ -11921,7 +11923,7 @@
       "ETc_Rata_rata_mm": 316.4543912303992,
       "Hujan_Rata_rata_mm": 1245.3392,
       "Defisit_Rata_rata_mm": 38.101071215413,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "21 Desember"
@@ -11933,7 +11935,7 @@
       "ETc_Rata_rata_mm": 317.1807068678843,
       "Hujan_Rata_rata_mm": 1247.3692,
       "Defisit_Rata_rata_mm": 38.13595292463594,
-      "Hari_Defisit_Rata_rata": 23.0,
+      "Hari_Defisit_Rata_rata": 23,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "24 Desember"
@@ -12581,7 +12583,7 @@
       "ETc_Rata_rata_mm": 333.5993121628763,
       "Hujan_Rata_rata_mm": 1132.4556,
       "Defisit_Rata_rata_mm": 49.29214717181734,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "17 Desember"
@@ -12761,7 +12763,7 @@
       "ETc_Rata_rata_mm": 333.5993121628763,
       "Hujan_Rata_rata_mm": 1132.4556,
       "Defisit_Rata_rata_mm": 49.29214717181734,
-      "Hari_Defisit_Rata_rata": 26.0,
+      "Hari_Defisit_Rata_rata": 26,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "17 Desember"
@@ -13037,7 +13039,7 @@
       "ETc_Rata_rata_mm": 550.7500209994098,
       "Hujan_Rata_rata_mm": 1586.4992,
       "Defisit_Rata_rata_mm": 88.19386692958591,
-      "Hari_Defisit_Rata_rata": 40.0,
+      "Hari_Defisit_Rata_rata": 40,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 2,
       "Periode_Tanam": "25 November"
@@ -13241,7 +13243,7 @@
       "ETc_Rata_rata_mm": 395.0876576148671,
       "Hujan_Rata_rata_mm": 1569.4952,
       "Defisit_Rata_rata_mm": 40.44756992456925,
-      "Hari_Defisit_Rata_rata": 24.0,
+      "Hari_Defisit_Rata_rata": 24,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 4,
       "Periode_Tanam": "12 Desember"
@@ -13433,7 +13435,7 @@
       "ETc_Rata_rata_mm": 359.8789952812505,
       "Hujan_Rata_rata_mm": 1338.8972,
       "Defisit_Rata_rata_mm": 37.59113347772119,
-      "Hari_Defisit_Rata_rata": 21.0,
+      "Hari_Defisit_Rata_rata": 21,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "28 Desember"
@@ -13553,7 +13555,7 @@
       "ETc_Rata_rata_mm": 416.6715503511405,
       "Hujan_Rata_rata_mm": 1568.3176,
       "Defisit_Rata_rata_mm": 45.30955889428965,
-      "Hari_Defisit_Rata_rata": 25.0,
+      "Hari_Defisit_Rata_rata": 25,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "11 Desember"
@@ -13613,7 +13615,7 @@
       "ETc_Rata_rata_mm": 359.8789952812505,
       "Hujan_Rata_rata_mm": 1338.8972,
       "Defisit_Rata_rata_mm": 37.59113347772119,
-      "Hari_Defisit_Rata_rata": 21.0,
+      "Hari_Defisit_Rata_rata": 21,
       "Jumlah_Tahun_Dianalisis": 25,
       "Peringkat": 5,
       "Periode_Tanam": "28 Desember"
