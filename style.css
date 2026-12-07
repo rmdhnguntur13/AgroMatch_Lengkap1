@@ -5171,3 +5171,78 @@ body.analysis-page #form-analisis > button {
     white-space: normal !important;
   }
 }
+
+
+/* =========================================
+   AGROMATCH TYPOGRAPHY SYSTEM
+   Headings: Manrope | Body/UI: DM Sans
+   Numeric data: Manrope with tabular figures
+   ========================================= */
+:root {
+  --font-heading: 'Manrope', 'DM Sans', Arial, sans-serif;
+  --font-body: 'DM Sans', Arial, sans-serif;
+  --font-data: 'Manrope', 'DM Sans', Arial, sans-serif;
+}
+body.home-page,
+body.analysis-page,
+body.recommendation-page,
+body.dashboard-page {
+  font-family: var(--font-body);
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+body.home-page :is(h1,h2,h3,h4,h5,h6),
+body.analysis-page :is(h1,h2,h3,h4,h5,h6),
+body.recommendation-page :is(h1,h2,h3,h4,h5,h6),
+body.dashboard-page :is(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--font-heading);
+  font-weight: 750;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+body.home-page :is(h1,h2,h3,h4,h5,h6) em,
+body.analysis-page :is(h1,h2,h3,h4,h5,h6) em,
+body.recommendation-page :is(h1,h2,h3,h4,h5,h6) em,
+body.dashboard-page :is(h1,h2,h3,h4,h5,h6) em {
+  font-family: var(--font-heading);
+  font-style: normal;
+  font-weight: 600;
+}
+body.home-page :is(p,li,label,small,input,select,textarea,button,a),
+body.analysis-page :is(p,li,label,small,input,select,textarea,button,a),
+body.recommendation-page :is(p,li,label,small,input,select,textarea,button,a),
+body.dashboard-page :is(p,li,label,small,input,select,textarea,button,a) {
+  font-family: var(--font-body);
+}
+body.home-page :is(.modern-label,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow,.eyebrow),
+body.analysis-page :is(.modern-label,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow,.eyebrow),
+body.recommendation-page :is(.modern-label,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow,.eyebrow),
+body.dashboard-page :is(.modern-label,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow,.eyebrow) {
+  font-family: var(--font-body);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  line-height: 1.45;
+}
+body.home-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.recommendation-score,.tanggal-rekomendasi h1),
+body.analysis-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.recommendation-score,.tanggal-rekomendasi h1),
+body.recommendation-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.recommendation-score,.tanggal-rekomendasi h1),
+body.dashboard-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.recommendation-score,.tanggal-rekomendasi h1) {
+  font-family: var(--font-data);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -.035em;
+}
+body.home-page :is(.dashboard-table,.dashboard-bar-value,.dashboard-rank),
+body.analysis-page :is(.dashboard-table,.dashboard-bar-value,.dashboard-rank),
+body.recommendation-page :is(.dashboard-table,.dashboard-bar-value,.dashboard-rank),
+body.dashboard-page :is(.dashboard-table,.dashboard-bar-value,.dashboard-rank) {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+body.home-page :is(.navbar,.menu),
+body.analysis-page :is(.navbar,.menu),
+body.recommendation-page :is(.navbar,.menu),
+body.dashboard-page :is(.navbar,.menu) {
+  font-family: var(--font-body);
+}
