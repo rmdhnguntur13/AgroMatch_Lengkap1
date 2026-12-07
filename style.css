@@ -5433,3 +5433,153 @@ body.recommendation-page .navbar {
   body.analysis-page p,
   body.recommendation-page p { font-size: .9rem; }
 }
+
+
+/* =========================================
+   AGROMATCH BACKGROUND DEPTH + TEXT CONTRAST
+   Subtle layered surfaces, readable text colors
+   ========================================= */
+body.home-page,
+body.dashboard-page,
+body.analysis-page,
+body.recommendation-page {
+  background-color: #e8e9e1 !important;
+  background-image:
+    radial-gradient(ellipse at 8% 7%, rgba(129,151,119,.16) 0, rgba(129,151,119,0) 34%),
+    radial-gradient(ellipse at 92% 24%, rgba(185,166,126,.13) 0, rgba(185,166,126,0) 30%),
+    radial-gradient(ellipse at 48% 88%, rgba(111,137,115,.10) 0, rgba(111,137,115,0) 38%),
+    linear-gradient(135deg, #eef0e8 0%, #e6e8df 48%, #eeede5 100%) !important;
+  background-attachment: fixed;
+  color: #2d4034;
+}
+
+/* Soft visual separation between page sections */
+body.home-page .modern-stats,
+body.home-page .modern-feature-section,
+body.home-page .modern-crop-section,
+body.dashboard-page .dashboard-main,
+body.analysis-page .page-wrap,
+body.recommendation-page .recommendation-wrap {
+  background: transparent;
+}
+body.home-page .modern-feature-card,
+body.home-page .modern-crop-card,
+body.dashboard-page .dashboard-panel,
+body.dashboard-page .dashboard-metric,
+body.analysis-page .analysis-form-panel,
+body.analysis-page .result-panel,
+body.analysis-page .analysis-stat,
+body.analysis-page .analysis-variable-card,
+body.recommendation-page .recommendation-form,
+body.recommendation-page .hasil-utama,
+body.recommendation-page .alternatif-tanam {
+  background: rgba(248,248,241,.94);
+  border-color: #d4dbd0;
+  box-shadow: 0 8px 22px rgba(37,55,43,.055);
+}
+
+/* Body copy and secondary text: readable on pale backgrounds */
+body.home-page :is(p,li,label,small),
+body.dashboard-page :is(p,li,label,small),
+body.analysis-page :is(p,li,label,small),
+body.recommendation-page :is(p,li,label,small) {
+  color: #536458;
+}
+body.home-page :is(.modern-section-heading p,.modern-stat span,.modern-stat-note),
+body.dashboard-page :is(.dashboard-section-title p,.dashboard-chart-caption,.dashboard-note,.dashboard-disclaimer p),
+body.analysis-page :is(.analysis-section-heading p,.analysis-stat div span,.analysis-variable-card small),
+body.recommendation-page :is(.recommendation-intro p,.analysis-section-heading p,.detail-item span) {
+  color: #647267;
+}
+body.home-page :is(h1,h2,h3,h4),
+body.dashboard-page :is(h1,h2,h3,h4),
+body.analysis-page :is(h1,h2,h3,h4),
+body.recommendation-page :is(h1,h2,h3,h4) {
+  color: #263f32;
+}
+
+/* Dark hero and navigation retain light, high-contrast typography */
+body.home-page .modern-hero :is(h1,h2,h3,p,span,a),
+body.dashboard-page .dashboard-heading :is(h1,h2,h3,p,span,small),
+body.analysis-page .editorial-hero :is(h1,h2,h3,p,span,a),
+body.recommendation-page .recommendation-hero :is(h1,h2,h3,p,span,a),
+.navbar :is(.logo,.menu a,.menu-toggle) {
+  color: #f2f3eb;
+}
+body.home-page .modern-hero h1 em,
+body.dashboard-page .dashboard-heading h1 em,
+body.analysis-page .editorial-hero h1 em,
+body.recommendation-page .recommendation-hero h1 em {
+  color: #c4d1b7;
+}
+body.home-page .modern-hero p,
+body.dashboard-page .dashboard-heading p,
+body.analysis-page .editorial-hero p,
+body.recommendation-page .recommendation-hero p {
+  color: #dce4d9;
+}
+
+/* Accent text must remain distinct from both background and body copy */
+body.home-page :is(.modern-label,.modern-stat strong,.modern-section-heading .section-kicker),
+body.dashboard-page :is(.dashboard-eyebrow,.dashboard-metric strong,.dashboard-result-highlight strong,.dashboard-result-stat strong),
+body.analysis-page :is(.eyebrow,.analysis-stat strong,.analysis-variable-card strong),
+body.recommendation-page :is(.eyebrow,.detail-item strong,.tanggal-rekomendasi h1) {
+  color: #31563e;
+}
+body.home-page .modern-hero :is(.modern-label,.modern-hero-number),
+body.dashboard-page .dashboard-heading .dashboard-eyebrow,
+body.analysis-page .editorial-hero .editorial-label,
+body.recommendation-page .recommendation-hero .recommendation-eyebrow {
+  color: #c6d4ba;
+}
+
+/* Form fields: visible text, placeholder and focus states */
+body.home-page :is(input,select,textarea),
+body.dashboard-page :is(input,select,textarea),
+body.analysis-page :is(input,select,textarea),
+body.recommendation-page :is(input,select,textarea) {
+  color: #2d4034;
+  background-color: #f4f5ee;
+  border-color: #cbd4c8;
+}
+body.home-page input::placeholder,
+body.dashboard-page input::placeholder,
+body.analysis-page input::placeholder,
+body.recommendation-page input::placeholder {
+  color: #788579;
+  opacity: 1;
+}
+body.home-page :is(input,select,textarea):focus,
+body.dashboard-page :is(input,select,textarea):focus,
+body.analysis-page :is(input,select,textarea):focus,
+body.recommendation-page :is(input,select,textarea):focus {
+  outline: 3px solid rgba(91,126,93,.2);
+  border-color: #66866b;
+}
+
+/* Keep table and chart labels readable */
+body.dashboard-page .dashboard-table :is(th,td),
+body.dashboard-page .dashboard-bar-row,
+body.dashboard-page .dashboard-bar-row strong {
+  color: #405347;
+}
+body.dashboard-page .dashboard-table th {
+  color: #637468;
+}
+body.analysis-page .analysis-form-note {
+  color: #526456;
+  background: #e4e9df;
+}
+body.recommendation-page .tanggal-rekomendasi {
+  color: #304b39;
+  background: #e2e9df;
+}
+
+@media (max-width: 700px) {
+  body.home-page,
+  body.dashboard-page,
+  body.analysis-page,
+  body.recommendation-page {
+    background-attachment: scroll;
+  }
+}
