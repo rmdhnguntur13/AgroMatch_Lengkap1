@@ -6448,9 +6448,6 @@ body.dashboard-page {
 .recommendation-page .recommendation-hero-image {
   background-image:
     linear-gradient(180deg,rgba(9,35,22,.02),rgba(8,31,19,.55)),
-    url('https://images.unsplash.com/photo-1499529112087-3cb3b73 under?auto=format&fit=crop&w=1200&q=85') !important;
-  background-image:
-    linear-gradient(180deg,rgba(9,35,22,.02),rgba(8,31,19,.55)),
     url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85') !important;
 }
 .analysis-page .editorial-hero-image:before,
