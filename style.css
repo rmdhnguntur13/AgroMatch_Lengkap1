@@ -7421,3 +7421,153 @@ body.recommendation-page #hasil-rekomendasi .periode-data-note {
     height: 36px;
   }
 }
+
+
+/* DASHBOARD — FINAL TEXT CONTRAST FIX */
+body.dashboard-page .dashboard-heading {
+  color: #f8fbf4 !important;
+}
+body.dashboard-page .dashboard-heading .dashboard-eyebrow {
+  color: #d5e7c8 !important;
+}
+body.dashboard-page .dashboard-heading h1,
+body.dashboard-page .dashboard-heading h1 em {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+body.dashboard-page .dashboard-heading h1 em {
+  color: #d7e9c9 !important;
+}
+body.dashboard-page .dashboard-heading p {
+  color: #f0f5ec !important;
+  opacity: 1 !important;
+}
+/* Panel periode dibuat terang agar label dan angka tidak tenggelam */
+body.dashboard-page .dashboard-period {
+  background: #f2f5eb !important;
+  border: 1px solid #dce7d5 !important;
+  color: #244b34 !important;
+}
+body.dashboard-page .dashboard-period span,
+body.dashboard-page .dashboard-period small {
+  color: #526b58 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-period strong,
+body.dashboard-page .dashboard-period-note strong {
+  color: #17452d !important;
+  opacity: 1 !important;
+}
+/* Kartu ringkasan dan seluruh teks pada panel */
+body.dashboard-page .dashboard-metric span,
+body.dashboard-page .dashboard-metric small {
+  color: #526456 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-metric strong {
+  color: #17452d !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-section-title h2 {
+  color: #193f2b !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-section-title p,
+body.dashboard-page .dashboard-chart-caption {
+  color: #4d6253 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-eyebrow {
+  color: #426b4b !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-filters label {
+  color: #294b35 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-filters select {
+  color: #203b2b !important;
+  background: #ffffff !important;
+}
+body.dashboard-page .dashboard-reset {
+  color: #ffffff !important;
+  background: #20583a !important;
+}
+/* Hasil utama */
+body.dashboard-page .dashboard-tag {
+  color: #214d32 !important;
+  background: #e2eedb !important;
+}
+body.dashboard-page .dashboard-result-highlight {
+  background: linear-gradient(135deg,#17452f,#286342) !important;
+}
+body.dashboard-page .dashboard-result-highlight span,
+body.dashboard-page .dashboard-result-highlight small {
+  color: #edf5e8 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-result-highlight strong {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-result-stat {
+  background: #f4f6ef !important;
+}
+body.dashboard-page .dashboard-result-stat span {
+  color: #526456 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-result-stat strong {
+  color: #17452f !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-result-stat small,
+body.dashboard-page .dashboard-note {
+  color: #526456 !important;
+  opacity: 1 !important;
+}
+/* Grafik dan tabel */
+body.dashboard-page .dashboard-bar-label {
+  color: #294b35 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-bar-row strong {
+  color: #214d32 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-chart-footnote {
+  color: #536657 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-table thead th {
+  color: #ffffff !important;
+  background: #19472f !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-table tbody td {
+  color: #294536 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-table tbody td strong {
+  color: #193f2b !important;
+}
+body.dashboard-page .dashboard-table tbody td small {
+  color: #526456 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-rank {
+  color: #17452f !important;
+  background: #dcebd3 !important;
+}
+body.dashboard-page .dashboard-disclaimer strong {
+  color: #214b32 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-disclaimer p {
+  color: #4e6253 !important;
+  opacity: 1 !important;
+}
+body.dashboard-page .dashboard-error {
+  color: #9b3028 !important;
+}
