@@ -6813,3 +6813,211 @@ body.dashboard-page {
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
+
+/* =========================================================
+   MOBILE WIDTH SAFETY — ALL INNER PAGES
+   Prevent narrow half-screen layouts and horizontal overflow.
+   ========================================================= */
+@media (max-width: 800px) {
+  html,
+  body {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-x: clip;
+  }
+
+  body.analysis-page,
+  body.recommendation-page,
+  body.dashboard-page {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  body.analysis-page .navbar,
+  body.recommendation-page .navbar,
+  body.dashboard-page .navbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  body.analysis-page .page-wrap,
+  body.recommendation-page .recommendation-wrap,
+  body.dashboard-page .dashboard-wrap {
+    display: block;
+    width: calc(100% - 32px) !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  body.analysis-page .editorial-hero,
+  body.recommendation-page .recommendation-hero,
+  body.dashboard-page .dashboard-heading,
+  body.analysis-page .analysis-overview,
+  body.analysis-page .analysis-form-panel,
+  body.analysis-page .result-panel,
+  body.analysis-page .analysis-variable-section,
+  body.analysis-page .history-panel,
+  body.recommendation-page .recommendation-intro,
+  body.recommendation-page .recommendation-form,
+  body.recommendation-page .recommendation-results-section,
+  body.dashboard-page .dashboard-metrics,
+  body.dashboard-page .dashboard-panel,
+  body.dashboard-page .dashboard-results {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.analysis-page .editorial-hero,
+  body.recommendation-page .recommendation-hero {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.analysis-page .editorial-hero-content,
+  body.recommendation-page .recommendation-hero-content {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    padding: 28px 22px !important;
+  }
+
+  body.analysis-page .editorial-hero-image,
+  body.recommendation-page .recommendation-hero-image {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    min-height: 220px !important;
+    height: 220px !important;
+    flex: 0 0 220px !important;
+    border-radius: 0 0 16px 16px !important;
+  }
+
+  body.analysis-page .analysis-overview {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.analysis-page .analysis-stat {
+    min-width: 0 !important;
+  }
+
+  body.analysis-page .analysis-stat:last-child {
+    grid-column: 1 / -1;
+  }
+
+  body.analysis-page .form-grid,
+  body.recommendation-page .recommendation-form,
+  body.dashboard-page .dashboard-filters {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.analysis-page .form-grid > *,
+  body.recommendation-page .recommendation-form > *,
+  body.dashboard-page .dashboard-filters > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body.analysis-page input,
+  body.analysis-page select,
+  body.recommendation-page select,
+  body.dashboard-page select {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  body.recommendation-page .recommendation-results-section,
+  body.recommendation-page .hasil-rekomendasi,
+  body.recommendation-page .hasil-utama,
+  body.recommendation-page .alternatif-tanam {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body.recommendation-page .detail-hasil,
+  body.dashboard-page .dashboard-result-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.dashboard-page .dashboard-heading {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.dashboard-page .dashboard-results {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.analysis-page .modern-footer,
+  body.recommendation-page .modern-footer,
+  body.dashboard-page .modern-footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  body.analysis-page .modern-footer-top,
+  body.recommendation-page .modern-footer-top,
+  body.dashboard-page .modern-footer-inner,
+  body.analysis-page .modern-footer-bottom,
+  body.recommendation-page .modern-footer-bottom,
+  body.dashboard-page .modern-footer-bottom {
+    min-width: 0 !important;
+    flex-wrap: wrap;
+  }
+
+  body.analysis-page *,
+  body.recommendation-page *,
+  body.dashboard-page * {
+    min-width: 0;
+  }
+
+  body.analysis-page .dashboard-table-scroll,
+  body.recommendation-page .tabel-alternatif,
+  body.dashboard-page .dashboard-table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 420px) {
+  body.analysis-page .page-wrap,
+  body.recommendation-page .recommendation-wrap,
+  body.dashboard-page .dashboard-wrap {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.analysis-page .analysis-overview,
+  body.recommendation-page .detail-hasil,
+  body.dashboard-page .dashboard-result-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.analysis-page .analysis-stat:last-child,
+  body.dashboard-page .dashboard-result-highlight {
+    grid-column: auto;
+  }
+
+  body.analysis-page .editorial-hero-content,
+  body.recommendation-page .recommendation-hero-content {
+    padding: 25px 19px !important;
+  }
+}
+
