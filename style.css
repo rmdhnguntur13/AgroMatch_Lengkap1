@@ -7298,3 +7298,126 @@ body.recommendation-page {
   .dashboard-page .dashboard-metric,
   .analysis-page .analysis-variable-card { transition:none !important; }
 }
+
+
+/* REKOMENDASI — KONTRAS WARNA DAN HIERARKI HASIL */
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi {
+  background: linear-gradient(120deg, #17432f 0%, #24583b 58%, #39704a 100%) !important;
+  color: #f8fbf4 !important;
+}
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi span,
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi h1,
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi p {
+  color: #f8fbf4 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi span {
+  display: block;
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: .025em;
+}
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi h1 {
+  margin: 9px 0 12px;
+  font: 800 clamp(2rem, 5vw, 3rem)/1.12 'Manrope', sans-serif !important;
+}
+body.recommendation-page #hasil-rekomendasi .tanggal-rekomendasi p {
+  font-weight: 600;
+  color: #e3efd9 !important;
+}
+body.recommendation-page #hasil-rekomendasi .tabel-alternatif table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+body.recommendation-page #hasil-rekomendasi .tabel-alternatif thead th {
+  background: #1b4932 !important;
+  color: #fff !important;
+  opacity: 1 !important;
+  font-weight: 700;
+  text-shadow: none !important;
+  padding: 16px 14px;
+}
+body.recommendation-page #hasil-rekomendasi .tabel-alternatif tbody td {
+  color: #294536 !important;
+  opacity: 1 !important;
+  font-weight: 500;
+  padding: 15px 14px;
+}
+body.recommendation-page #hasil-rekomendasi .tabel-alternatif tbody tr:hover td {
+  background: #e7f0e2 !important;
+}
+body.recommendation-page #hasil-rekomendasi .rank-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #edf2e9;
+  color: #31583d;
+  font-size: .78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+body.recommendation-page #hasil-rekomendasi .rank-chip-primary {
+  background: #dcebd0;
+  color: #19452e;
+}
+body.recommendation-page #hasil-rekomendasi .metode-rekomendasi {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 20px 22px;
+  border: 1px solid #d8e5d2;
+  border-radius: 15px;
+  background: linear-gradient(115deg, #edf4e8, #f8faf4);
+}
+body.recommendation-page #hasil-rekomendasi .metode-rekomendasi-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #dcebd3;
+  color: #245438;
+  font-size: 1.35rem;
+}
+body.recommendation-page #hasil-rekomendasi .metode-label {
+  color: #587b57;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+body.recommendation-page #hasil-rekomendasi .metode-rekomendasi h4 {
+  margin: 5px 0 6px;
+  color: #1e422f;
+  font: 800 1.05rem 'Manrope', sans-serif;
+}
+body.recommendation-page #hasil-rekomendasi .metode-rekomendasi p,
+body.recommendation-page #hasil-rekomendasi .periode-data-note {
+  margin: 0;
+  color: #506657 !important;
+  line-height: 1.7;
+}
+body.recommendation-page #hasil-rekomendasi .metode-rekomendasi strong {
+  color: #214b34;
+}
+body.recommendation-page #hasil-rekomendasi .periode-data-note {
+  margin-top: 14px !important;
+  font-size: .86rem;
+}
+@media (max-width: 520px) {
+  body.recommendation-page #hasil-rekomendasi .metode-rekomendasi {
+    padding: 16px;
+    gap: 12px;
+  }
+  body.recommendation-page #hasil-rekomendasi .metode-rekomendasi-icon {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+}
