@@ -267,8 +267,17 @@
 
                     </div>
 
-                    <p style="margin-top:20px;">
-                        Analisis menggunakan ${hasilUtama.Jumlah_Tahun_Dianalisis} tahun simulasi tanam lengkap (2000–2024), dengan rentang data iklim historis yang tersedia hingga 2025.
+                    <div class="metode-rekomendasi">
+                        <div class="metode-rekomendasi-icon">✳</div>
+                        <div>
+                            <span class="metode-label">DASAR PEMILIHAN</span>
+                            <h4>Mengapa waktu tanam ini dipilih?</h4>
+                            <p>AgroMatch membandingkan kandidat hari tanam (DOY), lalu memilih waktu dengan rata-rata defisit iklim paling rendah. Hasil ini menggunakan <strong>${hasilUtama.Jumlah_Tahun_Dianalisis} tahun simulasi tanam lengkap</strong> pada periode 2000–2024.</p>
+                        </div>
+                    </div>
+
+                    <p class="periode-data-note">
+                        Data iklim historis tersedia hingga 2025. Periode simulasi tanam dibatasi sampai 2024 agar siklus pertumbuhan yang dianalisis memiliki data harian lengkap.
                     </p>
 
                 </div>
@@ -300,7 +309,7 @@
                                 ${
                                     alternatif.map(item => `
                                         <tr>
-                                            <td>${item.Peringkat}</td>
+                                            <td><span class="rank-chip ${item.Peringkat === 1 ? "rank-chip-primary" : ""}">${item.Peringkat === 1 ? "★ Utama" : item.Peringkat}</span></td>
                                             <td>${item.Periode_Tanam}</td>
                                             <td>${item.DOY_Tanam}</td>
                                             <td>${formatAngka(
