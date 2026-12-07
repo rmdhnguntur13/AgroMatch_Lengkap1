@@ -1,33 +1,508 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rekomendasi Tanaman — AgroMatch</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Waktu Tanam | AgroMatch</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .rekomendasi-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .form-rekomendasi {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 18px;
+            align-items: end;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-weight: 600;
+        }
+
+        .form-group select {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .btn-rekomendasi {
+            padding: 13px 22px;
+            border: none;
+            border-radius: 8px;
+            background: #26734d;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-rekomendasi:hover {
+            background: #195b3b;
+        }
+
+        .hasil-rekomendasi {
+            margin-top: 30px;
+        }
+
+        .hasil-utama {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .tanggal-rekomendasi {
+            background: #edf7f0;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .tanggal-rekomendasi h1 {
+            color: #26734d;
+            font-size: 35px;
+            margin: 10px 0;
+        }
+
+        .detail-hasil {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .detail-item {
+            background: #f7f9f7;
+            padding: 17px;
+            border-radius: 10px;
+        }
+
+        .detail-item span {
+            display: block;
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .detail-item strong {
+            font-size: 18px;
+            color: #26734d;
+        }
+
+        .alternatif-tanam {
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .tabel-alternatif {
+            overflow-x: auto;
+        }
+
+        .tabel-alternatif table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .tabel-alternatif th,
+        .tabel-alternatif td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .tabel-alternatif th {
+            background: #edf7f0;
+            color: #26734d;
+        }
+
+        .catatan-simulasi {
+            background: #fff8e8;
+            border-left: 4px solid #d9a441;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .pesan-kosong {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            color: #666;
+        }
+
+        @media (max-width: 750px) {
+            .form-rekomendasi {
+                grid-template-columns: 1fr;
+            }
+
+            .detail-hasil {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 420px) {
+            .detail-hasil {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <nav class="navbar">
-    <a class="logo" href="index.html">🌱 AgroMatch</a>
-    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-    <div class="menu"><a href="index.html">Home</a><a href="analisis.html">Analisis</a><a class="active" href="rekomendasi.html">Rekomendasi</a></div>
-  </nav>
-  <main class="page-wrap">
-    <header class="page-heading"><span class="eyebrow">REKOMENDASI AWAL</span><h1>Tanaman yang Cocok untuk Rencanamu</h1><p>Masukkan lokasi dan bulan mulai tanam. AgroMatch akan menampilkan perbandingan skor simulasi dan mencoba mengambil prakiraan cuaca.</p></header>
-    <section class="panel">
-      <form id="form-rekomendasi" class="form-grid two-cols">
-        <div class="field"><label for="lokasi-rekomendasi">Lokasi</label><input id="lokasi-rekomendasi" name="lokasi" placeholder="Contoh: Bogor, Jawa Barat" required><small>Gunakan nama kecamatan/kota/kabupaten yang cukup spesifik.</small></div>
-        <div class="field"><label for="bulan-rekomendasi">Bulan mulai tanam</label><select id="bulan-rekomendasi" name="bulan" required><option value="">Pilih bulan</option><option>Januari</option><option>Februari</option><option>Maret</option><option>April</option><option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option><option>September</option><option>Oktober</option><option>November</option><option>Desember</option></select></div>
-        <button class="button primary full-width" type="submit">Cari Rekomendasi →</button>
-      </form>
-    </section>
-    <section id="hasil-rekomendasi" class="results-stack" hidden aria-live="polite">
-      <div id="kartu-cuaca" class="panel weather-card" hidden></div>
-      <div class="panel"><span class="eyebrow">HASIL PERBANDINGAN</span><h2>Urutan Kecocokan Tanaman</h2><p class="muted">Skor menggunakan kriteria demo dan kecocokan bulan tanam. Data prakiraan cuaca ditampilkan terpisah dan belum menjadi bagian dari skor.</p><div id="daftar-rekomendasi" class="recommendation-list"></div><div id="grafik-perbandingan" class="chart-list"></div></div>
-      <p class="disclaimer">Penting: ini prototipe edukasi. Skor tidak tervalidasi untuk keputusan budidaya. Periksa data iklim jangka panjang, kondisi tanah, varietas, dan rekomendasi penyuluh setempat sebelum menanam.</p>
-    </section>
-  </main>
-  <footer class="footer"><a class="logo" href="index.html">🌱 AgroMatch</a><p>Kenali potensi lahan, rencanakan budidaya.</p></footer>
-  <script src="script.js"></script>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">AgroMatch</a>
+
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="analisis.html">Analisis</a>
+                <a href="rekomendasi.html" class="active">Rekomendasi</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="rekomendasi-container">
+
+        <section class="judul-halaman">
+            <h1>Rekomendasi Waktu Tanam</h1>
+            <p>
+                Temukan waktu tanam berdasarkan hasil simulasi
+                kebutuhan air tanaman dan kondisi iklim historis
+                di wilayah Jawa Barat.
+            </p>
+        </section>
+
+        <!-- FORM -->
+        <form id="form-rekomendasi" class="form-rekomendasi">
+
+            <div class="form-group">
+                <label for="lokasi-rekomendasi">
+                    Kabupaten/Kota
+                </label>
+
+                <select id="lokasi-rekomendasi" required>
+                    <option value="">Memuat wilayah...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tanaman-rekomendasi">
+                    Komoditas Tanaman
+                </label>
+
+                <select id="tanaman-rekomendasi" required>
+                    <option value="">Pilih tanaman</option>
+                    <option value="Cabai">Cabai</option>
+                    <option value="Jagung">Jagung</option>
+                    <option value="Kentang">Kentang</option>
+                    <option value="Tomat">Tomat</option>
+                    <option value="Kubis">Kubis</option>
+                    <option value="Wortel">Wortel</option>
+                    <option value="Padi">Padi</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-rekomendasi">
+                Cari Rekomendasi
+            </button>
+
+        </form>
+
+        <!-- HASIL -->
+        <section id="hasil-rekomendasi" class="hasil-rekomendasi">
+            <div class="pesan-kosong">
+                Silakan pilih wilayah dan tanaman untuk melihat
+                rekomendasi waktu tanam.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 AgroMatch | Rekomendasi Berbasis Data Agroklimat</p>
+    </footer>
+
+    <!-- SCRIPT REKOMENDASI -->
+    <script>
+        let dataSimulasiAgroMatch = null;
+
+        // Memuat data simulasi JSON
+        async function muatDataSimulasi() {
+            const lokasiSelect = document.getElementById(
+                "lokasi-rekomendasi"
+            );
+
+            try {
+                const response = await fetch(
+                    "./data/simulasi_waktu_tanam.json"
+                );
+
+                if (!response.ok) {
+                    throw new Error("Data simulasi tidak ditemukan.");
+                }
+
+                dataSimulasiAgroMatch = await response.json();
+
+                const wilayah = [
+                    ...new Set(
+                        dataSimulasiAgroMatch.rekomendasi.map(
+                            item => item.Wilayah
+                        )
+                    )
+                ].sort();
+
+                lokasiSelect.innerHTML =
+                    '<option value="">Pilih Kabupaten/Kota</option>';
+
+                wilayah.forEach(nama => {
+                    const option = document.createElement("option");
+                    option.value = nama;
+                    option.textContent = nama;
+                    lokasiSelect.appendChild(option);
+                });
+
+                console.log("Data simulasi berhasil dimuat.");
+
+            } catch (error) {
+                console.error(error);
+
+                lokasiSelect.innerHTML =
+                    '<option value="">Gagal memuat wilayah</option>';
+            }
+        }
+
+        // Format angka
+        function formatAngka(nilai) {
+            return Number(nilai).toLocaleString("id-ID", {
+                maximumFractionDigits: 2
+            });
+        }
+
+        // Menampilkan rekomendasi
+        function tampilkanRekomendasi(wilayah, tanaman) {
+            const hasilUtama =
+                dataSimulasiAgroMatch.rekomendasi.find(item =>
+                    item.Wilayah === wilayah &&
+                    item.Tanaman === tanaman
+                );
+
+            const alternatif =
+                dataSimulasiAgroMatch.top5
+                    .filter(item =>
+                        item.Wilayah === wilayah &&
+                        item.Tanaman === tanaman
+                    )
+                    .sort((a, b) => a.Peringkat - b.Peringkat);
+
+            const container = document.getElementById(
+                "hasil-rekomendasi"
+            );
+
+            if (!hasilUtama) {
+                container.innerHTML = `
+                    <div class="pesan-kosong">
+                        Data rekomendasi tidak ditemukan.
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = `
+                <div class="hasil-utama">
+
+                    <h2>Hasil Rekomendasi AgroMatch</h2>
+
+                    <p>
+                        ${hasilUtama.Tanaman} di
+                        ${hasilUtama.Wilayah}
+                    </p>
+
+                    <div class="tanggal-rekomendasi">
+                        <span>Rekomendasi Waktu Tanam</span>
+                        <h1>${hasilUtama.Periode_Tanam}</h1>
+                        <p>
+                            Day of Year (DOY):
+                            ${hasilUtama.DOY_Tanam}
+                        </p>
+                    </div>
+
+                    <h3>Ringkasan Kebutuhan Air dan Iklim</h3>
+
+                    <div class="detail-hasil">
+
+                        <div class="detail-item">
+                            <span>ETc rata-rata</span>
+                            <strong>
+                                ${formatAngka(
+                                    hasilUtama.ETc_Rata_rata_mm
+                                )} mm
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Curah hujan rata-rata</span>
+                            <strong>
+                                ${formatAngka(
+                                    hasilUtama.Hujan_Rata_rata_mm
+                                )} mm
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Defisit iklim rata-rata</span>
+                            <strong>
+                                ${formatAngka(
+                                    hasilUtama.Defisit_Rata_rata_mm
+                                )} mm
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Hari mengalami defisit</span>
+                            <strong>
+                                ${formatAngka(
+                                    hasilUtama.Hari_Defisit_Rata_rata
+                                )} hari
+                            </strong>
+                        </div>
+
+                    </div>
+
+                    <p style="margin-top:20px;">
+                        Analisis menggunakan data historis
+                        ${hasilUtama.Jumlah_Tahun_Dianalisis}
+                        tahun (2000–2024).
+                    </p>
+
+                </div>
+
+                <div class="alternatif-tanam">
+
+                    <h3>5 Alternatif Waktu Tanam</h3>
+
+                    <p>
+                        Alternatif diurutkan berdasarkan nilai
+                        defisit iklim rata-rata terendah.
+                    </p>
+
+                    <div class="tabel-alternatif">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Peringkat</th>
+                                    <th>Waktu Tanam</th>
+                                    <th>DOY</th>
+                                    <th>ETc (mm)</th>
+                                    <th>Hujan (mm)</th>
+                                    <th>Defisit (mm)</th>
+                                    <th>Hari Defisit</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                ${
+                                    alternatif.map(item => `
+                                        <tr>
+                                            <td>${item.Peringkat}</td>
+                                            <td>${item.Periode_Tanam}</td>
+                                            <td>${item.DOY_Tanam}</td>
+                                            <td>${formatAngka(
+                                                item.ETc_Rata_rata_mm
+                                            )}</td>
+                                            <td>${formatAngka(
+                                                item.Hujan_Rata_rata_mm
+                                            )}</td>
+                                            <td>${formatAngka(
+                                                item.Defisit_Rata_rata_mm
+                                            )}</td>
+                                            <td>${formatAngka(
+                                                item.Hari_Defisit_Rata_rata
+                                            )}</td>
+                                        </tr>
+                                    `).join("")
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+                <div class="catatan-simulasi">
+                    <strong>Catatan:</strong>
+                    Rekomendasi merupakan waktu tanam dengan
+                    defisit iklim rata-rata terendah berdasarkan
+                    simulasi data historis 2000–2024.
+                    Hasil ini bukan jaminan kondisi air aktual
+                    di lahan karena belum memperhitungkan
+                    simpanan air tanah, hujan efektif, limpasan,
+                    dan kebutuhan irigasi.
+                    Khusus tanaman padi, kebutuhan air untuk
+                    penggenangan dan perkolasi juga belum dihitung.
+                </div>
+            `;
+        }
+
+        // Event form
+        document.getElementById("form-rekomendasi")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                if (!dataSimulasiAgroMatch) {
+                    alert("Data simulasi belum berhasil dimuat.");
+                    return;
+                }
+
+                const wilayah = document.getElementById(
+                    "lokasi-rekomendasi"
+                ).value;
+
+                const tanaman = document.getElementById(
+                    "tanaman-rekomendasi"
+                ).value;
+
+                if (!wilayah || !tanaman) {
+                    alert("Pilih wilayah dan tanaman terlebih dahulu.");
+                    return;
+                }
+
+                tampilkanRekomendasi(wilayah, tanaman);
+            });
+
+        // Jalankan saat halaman dibuka
+        document.addEventListener(
+            "DOMContentLoaded",
+            muatDataSimulasi
+        );
+    </script>
+
 </body>
 </html>

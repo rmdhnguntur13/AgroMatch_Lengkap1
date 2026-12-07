@@ -1,64 +1,280 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AgroMatch membantu mengeksplorasi kecocokan tanaman berdasarkan lokasi dan kondisi lingkungan.">
-  <title>AgroMatch — Pertanian Berbasis Data</title>
+  <meta name="description" content="AgroMatch membantu mengeksplorasi kondisi agroklimat dan rekomendasi waktu tanam di Jawa Barat.">
+  <title>AgroMatch — Agriculture Intelligence</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <nav class="navbar">
-    <a class="logo" href="index.html">🌱 AgroMatch</a>
-    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-    <div class="menu">
-      <a class="active" href="index.html">Home</a>
+
+<body class="home-page home-modern">
+
+<nav class="navbar">
+  <a class="logo" href="index.html">
+    <span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+
+  <div class="menu">
+    <a class="active" href="index.html">Beranda</a>
+    <a href="analisis.html">Analisis</a>
+    <a href="rekomendasi.html">Rekomendasi</a>
+    <a class="nav-cta" href="analisis.html">Mulai eksplorasi <span>↗</span></a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="modern-hero">
+    <div class="modern-hero-bg"></div>
+    <div class="modern-hero-overlay"></div>
+
+    <div class="modern-hero-content">
+      <div class="modern-label">
+        <span></span> AGRICULTURE INTELLIGENCE PLATFORM
+      </div>
+
+      <h1>
+        Tanam lebih tepat,<br>
+        <em>pahami kondisi alam.</em>
+      </h1>
+
+      <p>
+        Eksplorasi data iklim dan temukan waktu tanam potensial
+        berdasarkan karakteristik wilayah di Jawa Barat.
+      </p>
+
+      <div class="modern-actions">
+        <a href="analisis.html" class="modern-btn">
+          Mulai Analisis <span>↗</span>
+        </a>
+
+        <a href="rekomendasi.html" class="modern-outline-btn">
+          Lihat Rekomendasi <span>→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="modern-hero-bottom">
+      <span>CLIMATE</span>
+      <span class="modern-line"></span>
+      <span>LAND</span>
+      <span class="modern-line"></span>
+      <span>CROPS</span>
+      <span class="modern-location">WEST JAVA · INDONESIA</span>
+    </div>
+
+    <div class="modern-hero-number">01 — 04</div>
+  </section>
+
+  <!-- STATISTIK -->
+  <section class="modern-stats">
+    <div class="modern-stats-intro">
+      <span>✳</span>
+      <p>AGROMATCH<br>AT A GLANCE</p>
+    </div>
+
+    <div class="modern-stat">
+      <strong>27</strong>
+      <span>Kabupaten / Kota<br>di Jawa Barat</span>
+    </div>
+
+    <div class="modern-stat">
+      <strong>07</strong>
+      <span>Komoditas<br>pertanian</span>
+    </div>
+
+    <div class="modern-stat">
+      <strong>26</strong>
+      <span>Tahun data<br>iklim historis</span>
+    </div>
+
+    <div class="modern-stat-note">
+      DATA IKLIM HARIAN<br>
+      <span>2000 — 2025</span>
+    </div>
+  </section>
+
+  <!-- FITUR -->
+  <section class="modern-feature-section">
+    <div class="modern-section-heading">
+      <div>
+        <span class="modern-eyebrow">EXPLORE THE PLATFORM / 01</span>
+        <h2>Kenali kondisi.<br><em>Tentukan langkah.</em></h2>
+      </div>
+
+      <p>
+        Gunakan informasi agroklimat untuk memahami kondisi wilayah
+        dan mengeksplorasi waktu tanam potensial.
+      </p>
+    </div>
+
+    <div class="modern-feature-grid">
+
+      <a href="analisis.html" class="modern-feature-card">
+        <img
+          src="https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=1200&q=85"
+          alt="Lanskap hijau pertanian">
+
+        <div class="modern-card-shade"></div>
+
+        <span class="modern-card-number">01 / ANALYZE</span>
+
+        <div class="modern-feature-content">
+          <span class="modern-feature-icon">↗</span>
+          <span class="modern-feature-tag">CLIMATE EXPLORATION</span>
+          <h3>Analisis<br>Agroklimat</h3>
+          <p>Jelajahi data iklim historis berdasarkan wilayah.</p>
+        </div>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-feature-card">
+        <img
+          src="https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=1200&q=85"
+          alt="Tanaman cabai di lahan pertanian">
+
+        <div class="modern-card-shade"></div>
+
+        <span class="modern-card-number">02 / RECOMMEND</span>
+
+        <div class="modern-feature-content">
+          <span class="modern-feature-icon">↗</span>
+          <span class="modern-feature-tag">PLANTING SIMULATION</span>
+          <h3>Rekomendasi<br>Waktu Tanam</h3>
+          <p>Temukan periode tanam potensial berdasarkan simulasi iklim.</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- KOMODITAS -->
+  <section class="modern-crop-section">
+    <div class="modern-section-heading">
+      <div>
+        <span class="modern-eyebrow">COMMODITY EXPLORER / 02</span>
+        <h2>Eksplorasi <em>komoditas.</em></h2>
+      </div>
+
+      <p>
+        Tujuh komoditas dengan karakteristik kebutuhan lingkungan
+        yang berbeda.
+      </p>
+    </div>
+
+    <div class="modern-crop-grid">
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=700&q=85" alt="Cabai">
+        <span>01</span>
+        <div><small>CAPSICUM ANNUUM</small><h3>Cabai</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=700&q=85" alt="Jagung">
+        <span>02</span>
+        <div><small>ZEA MAYS</small><h3>Jagung</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=85" alt="Kentang">
+        <span>03</span>
+        <div><small>SOLANUM TUBEROSUM</small><h3>Kentang</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=700&q=85" alt="Tomat">
+        <span>04</span>
+        <div><small>SOLANUM LYCOPERSICUM</small><h3>Tomat</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=700&q=85" alt="Kubis">
+        <span>05</span>
+        <div><small>BRASSICA OLERACEA</small><h3>Kubis</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=700&q=85" alt="Wortel">
+        <span>06</span>
+        <div><small>DAUCUS CAROTA</small><h3>Wortel</h3></div>
+        <b>↗</b>
+      </a>
+
+      <a href="rekomendasi.html" class="modern-crop-card">
+        <img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=85" alt="Padi">
+        <span>07</span>
+        <div><small>ORYZA SATIVA</small><h3>Padi</h3></div>
+        <b>↗</b>
+      </a>
+
+    </div>
+
+    <div class="modern-crop-footer">
+      <span>7 AGRICULTURAL COMMODITIES</span>
+      <a href="rekomendasi.html">JELAJAHI REKOMENDASI <span>↗</span></a>
+    </div>
+  </section>
+
+  <!-- PENUTUP -->
+  <section class="modern-closing">
+    <div class="modern-closing-bg"></div>
+
+    <div class="modern-closing-content">
+      <span class="modern-eyebrow">GROW WITH INSIGHT</span>
+      <h2>Mulai dari lokasi.<br><em>Temukan potensinya.</em></h2>
+      <p>
+        Kenali kondisi agroklimat dan eksplorasi informasi
+        untuk mendukung perencanaan budidaya.
+      </p>
+
+      <a href="analisis.html" class="modern-btn">
+        Jelajahi AgroMatch <span>↗</span>
+      </a>
+    </div>
+
+    <div class="modern-closing-mark">✳</div>
+  </section>
+
+</main>
+
+<footer class="modern-footer">
+  <div class="modern-footer-top">
+    <div>
+      <a class="logo" href="index.html">
+        <span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span>
+      </a>
+      <p>Climate × Land × Crops</p>
+    </div>
+
+    <div class="modern-footer-links">
+      <a href="index.html">Beranda</a>
       <a href="analisis.html">Analisis</a>
       <a href="rekomendasi.html">Rekomendasi</a>
     </div>
-  </nav>
+  </div>
 
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <span class="eyebrow">PERTANIAN BERBASIS DATA</span>
-        <h1>Tanam lebih tepat,<br><span>rencanakan lebih cermat.</span></h1>
-        <p>Jelajahi kecocokan tanaman berdasarkan lokasi, waktu tanam, dan informasi cuaca untuk membantu perencanaan budidaya.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="rekomendasi.html">Cari Rekomendasi <span>→</span></a>
-          <a class="button secondary" href="analisis.html">Coba Analisis</a>
-        </div>
-        <p class="small-note">Prototipe edukasi — hasil bukan pengganti konsultasi penyuluh pertanian.</p>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
-        <div class="plant plant-one"><i></i><b></b><span></span></div>
-        <div class="plant plant-two"><i></i><b></b><span></span></div>
-        <div class="plant plant-three"><i></i><b></b><span></span></div>
-        <div class="visual-label">🌦️ Cuaca · 🌱 Tanaman · 📍 Lokasi</div>
-      </div>
-    </section>
+  <div class="modern-footer-bottom">
+    <span>© 2026 AgroMatch</span>
+    <span>AGRICULTURE INTELLIGENCE PLATFORM</span>
+    <span>WEST JAVA, INDONESIA</span>
+  </div>
+</footer>
 
-    <section class="section">
-      <div class="section-heading">
-        <span class="eyebrow">FITUR UTAMA</span>
-        <h2>Satu langkah awal untuk keputusan tanam</h2>
-        <p>Gunakan fitur AgroMatch untuk mengeksplorasi kondisi lingkungan dan membandingkan pilihan tanaman.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card"><div class="feature-icon">📍</div><h3>Berbasis lokasi</h3><p>Masukkan nama wilayah untuk mengambil prakiraan cuaca yang tersedia.</p></article>
-        <article class="feature-card"><div class="feature-icon">🌦️</div><h3>Informasi cuaca</h3><p>Lihat ringkasan suhu dan curah hujan prakiraan untuk 7 hari ke depan.</p></article>
-        <article class="feature-card"><div class="feature-icon">📊</div><h3>Perbandingan tanaman</h3><p>Bandingkan skor simulasi cabai, jagung, ubi jalar, dan kedelai.</p></article>
-      </div>
-    </section>
-
-    <section class="callout">
-      <div><span class="eyebrow">MULAI DARI SINI</span><h2>Kenali kondisi lokasi sebelum memilih tanaman.</h2><p>Masukkan wilayah dan bulan tanam untuk melihat ringkasan rekomendasi awal.</p></div>
-      <a class="button light" href="rekomendasi.html">Mulai Sekarang →</a>
-    </section>
-  </main>
-
-  <footer class="footer"><a class="logo" href="index.html">🌱 AgroMatch</a><p>Kenali potensi lahan, rencanakan budidaya.</p><small>© 2026 AgroMatch · Prototipe pendukung keputusan pertanian</small></footer>
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

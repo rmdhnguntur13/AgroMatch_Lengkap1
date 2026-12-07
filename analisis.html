@@ -1,41 +1,282 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analisis data iklim historis untuk mendukung pemilihan komoditas pertanian di Jawa Barat.">
   <title>Analisis Tanaman — AgroMatch</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <nav class="navbar">
     <a class="logo" href="index.html">🌱 AgroMatch</a>
-    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-    <div class="menu"><a href="index.html">Home</a><a class="active" href="analisis.html">Analisis</a><a href="rekomendasi.html">Rekomendasi</a></div>
+
+    <button class="menu-toggle"
+      aria-label="Buka menu"
+      aria-expanded="false">☰</button>
+
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a class="active" href="analisis.html">Analisis</a>
+      <a href="rekomendasi.html">Rekomendasi</a>
+    </div>
   </nav>
+
   <main class="page-wrap">
-    <header class="page-heading"><span class="eyebrow">ANALISIS KESESUAIAN</span><h1>Analisis Kesesuaian Tanaman</h1><p>Masukkan lokasi dan tanaman untuk melihat simulasi kecocokan berdasarkan parameter lingkungan.</p></header>
-    <section class="panel">
+
+    <header class="editorial-hero">
+  <div class="editorial-hero-content">
+    <span class="editorial-label">AGROMATCH — CLIMATE INTELLIGENCE</span>
+
+    <h1>
+      Membaca Iklim,<br>
+      <em>Memahami Potensi Tanam.</em>
+    </h1>
+
+    <p>
+      Eksplorasi data iklim historis Jawa Barat untuk memahami
+      karakteristik lingkungan dan mendukung keputusan pertanian.
+    </p>
+
+    <a href="#form-analisis" class="editorial-cta">
+      Mulai Analisis <span>↗</span>
+    </a>
+  </div>
+
+  <div class="editorial-hero-image">
+    <div class="hero-image-caption">
+      <span>AGROCLIMATE DATA</span>
+      <strong>Jawa Barat, Indonesia</strong>
+    </div>
+  </div>
+</header>
+
+
+    <!-- RINGKASAN DATABASE -->
+    <section class="analysis-overview">
+      <div class="analysis-stat">
+        <span class="analysis-stat-icon">⌖</span>
+        <div>
+          <strong>27</strong>
+          <span>Kabupaten/Kota</span>
+        </div>
+      </div>
+
+      <div class="analysis-stat">
+        <span class="analysis-stat-icon">♧</span>
+        <div>
+          <strong>7</strong>
+          <span>Komoditas</span>
+        </div>
+      </div>
+
+      <div class="analysis-stat">
+        <span class="analysis-stat-icon">◷</span>
+        <div>
+          <strong>26 Tahun</strong>
+          <span>Periode 2000–2025</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM ANALISIS -->
+    <section class="panel analysis-form-panel">
+
+      <div class="analysis-section-heading">
+        <div>
+          <span class="eyebrow">01 / INPUT</span>
+          <h2>Mulai Analisis</h2>
+          <p>Pilih wilayah, komoditas, dan waktu mulai tanam.</p>
+        </div>
+      </div>
+
       <form id="form-analisis" class="form-grid">
-        <div class="field"><label for="lokasi">Lokasi</label><input id="lokasi" name="lokasi" placeholder="Contoh: Bogor" required><small>Versi demo mendukung Bogor, Jakarta, dan Bandung.</small></div>
-        <div class="field"><label for="tanaman">Tanaman</label><select id="tanaman" name="tanaman" required><option value="">Pilih tanaman</option><option>Cabai</option><option>Jagung</option><option>Ubi Jalar</option><option>Kedelai</option></select></div>
-        <div class="field"><label for="bulan">Bulan mulai tanam</label><select id="bulan" name="bulan" required><option value="">Pilih bulan</option><option>Januari</option><option>Februari</option><option>Maret</option><option>April</option><option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option><option>September</option><option>Oktober</option><option>November</option><option>Desember</option></select></div>
-        <button class="button primary full-width" type="submit">Analisis Kecocokan</button>
+
+        <div class="field">
+          <label for="lokasi">Wilayah Kabupaten/Kota</label>
+          <select id="lokasi" name="lokasi" required>
+            <option value="">Pilih wilayah</option>
+            <option value="Kab. Bogor">Kab. Bogor</option>
+            <option value="Kab. Cianjur">Kab. Cianjur</option>
+            <option value="Kab. Bandung">Kab. Bandung</option>
+            <option value="Kab. Bandung Barat">Kab. Bandung Barat</option>
+            <option value="Kab. Bekasi">Kab. Bekasi</option>
+            <option value="Kab. Ciamis">Kab. Ciamis</option>
+            <option value="Kab. Cirebon">Kab. Cirebon</option>
+            <option value="Kab. Garut">Kab. Garut</option>
+            <option value="Kab. Indramayu">Kab. Indramayu</option>
+            <option value="Kab. Karawang">Kab. Karawang</option>
+            <option value="Kab. Kuningan">Kab. Kuningan</option>
+            <option value="Kab. Majalengka">Kab. Majalengka</option>
+            <option value="Kab. Pangandaran">Kab. Pangandaran</option>
+            <option value="Kab. Purwakarta">Kab. Purwakarta</option>
+            <option value="Kab. Subang">Kab. Subang</option>
+            <option value="Kab. Sukabumi">Kab. Sukabumi</option>
+            <option value="Kab. Sumedang">Kab. Sumedang</option>
+            <option value="Kab. Tasikmalaya">Kab. Tasikmalaya</option>
+            <option value="Kota Bandung">Kota Bandung</option>
+            <option value="Kota Banjar">Kota Banjar</option>
+            <option value="Kota Bekasi">Kota Bekasi</option>
+            <option value="Kota Bogor">Kota Bogor</option>
+            <option value="Kota Cimahi">Kota Cimahi</option>
+            <option value="Kota Cirebon">Kota Cirebon</option>
+            <option value="Kota Depok">Kota Depok</option>
+            <option value="Kota Sukabumi">Kota Sukabumi</option>
+            <option value="Kota Tasikmalaya">Kota Tasikmalaya</option>
+          </select>
+          <small>Data tersedia untuk 27 kabupaten/kota di Jawa Barat.</small>
+        </div>
+
+        <div class="field">
+          <label for="tanaman">Komoditas Pertanian</label>
+          <select id="tanaman" name="tanaman" required>
+            <option value="">Pilih komoditas</option>
+            <option value="Cabai">Cabai</option>
+            <option value="Jagung">Jagung</option>
+            <option value="Kentang">Kentang</option>
+            <option value="Tomat">Tomat</option>
+            <option value="Kubis">Kubis</option>
+            <option value="Wortel">Wortel</option>
+            <option value="Padi">Padi</option>
+          </select>
+        </div>
+
+        <div class="field">
+  <label for="tanggal-tanam">Tanggal Mulai Tanam</label>
+  <input
+    type="date"
+    id="tanggal-tanam"
+    name="tanggal-tanam"
+    required
+  >
+  <small>
+    Tanggal dan bulan yang dipilih akan diterapkan pada setiap
+    tahun dalam data historis.
+  </small>
+</div>
+
+        <button class="button primary full-width" type="submit">
+          Tampilkan Analisis Data →
+        </button>
+
       </form>
     </section>
+
+    <!-- HASIL ANALISIS -->
     <section id="hasil" class="panel result-panel" hidden aria-live="polite">
-      <div class="result-top"><div><span class="eyebrow">HASIL SIMULASI</span><h2 id="hasil-tanaman">—</h2><p id="hasil-lokasi">—</p></div><div id="hasil-skor" class="score-circle">—%</div></div>
-      <div id="hasil-status" class="status-pill">Menunggu hasil</div>
+
+      <div class="analysis-section-heading">
+        <div>
+          <span class="eyebrow">02 / HASIL</span>
+          <h2>Hasil Penelusuran</h2>
+          <p>Informasi ketersediaan data iklim berdasarkan pilihanmu.</p>
+        </div>
+      </div>
+
+      <div class="result-top">
+        <div>
+          <h2 id="hasil-tanaman">—</h2>
+          <p id="hasil-lokasi">—</p>
+        </div>
+        <div id="hasil-skor" class="score-circle">—</div>
+      </div>
+
+      <div id="hasil-status" class="status-pill">
+        Menunggu hasil
+      </div>
+
       <p id="hasil-keterangan" class="muted"></p>
-      <h3>Rincian parameter</h3>
+
+      <div class="analysis-result-divider"></div>
+
+      <h3>Informasi Data Iklim</h3>
       <div id="faktor-analisis" class="factor-list"></div>
-      <p class="disclaimer">Skor ini merupakan simulasi dengan data contoh, bukan hasil pengukuran lahan atau validasi agronomis.</p>
+
+      <p class="disclaimer">
+        Hasil analisis merupakan penilaian awal kesesuaian agroklimat
+  berdasarkan data iklim historis, parameter tanaman, serta
+  informasi umum tanah dan elevasi wilayah. Hasil belum
+  menggantikan verifikasi kondisi lahan secara langsung..
+      </p>
+
     </section>
-    <section id="panel-riwayat" class="panel">
-      <div class="history-heading"><div><span class="eyebrow">TERSIMPAN DI PERANGKAT INI</span><h2>Riwayat Analisis</h2></div><button id="hapus-riwayat" class="button secondary small-button" type="button">Hapus Riwayat</button></div>
-      <div id="daftar-riwayat" class="history-list"><p class="muted">Belum ada riwayat analisis.</p></div>
+
+    <!-- PARAMETER IKLIM -->
+    <section class="analysis-variable-section">
+
+      <div class="analysis-section-heading">
+        <div>
+          <span class="eyebrow">DATABASE AGROMATCH</span>
+          <h2>Parameter Iklim</h2>
+          <p>Variabel lingkungan yang digunakan dalam penelusuran data.</p>
+        </div>
+      </div>
+
+      <div class="analysis-variable-grid">
+
+        <div class="analysis-variable-card">
+          <span>01</span>
+          <strong>Suhu Udara</strong>
+          <small>Suhu minimum, rata-rata, dan maksimum</small>
+        </div>
+
+        <div class="analysis-variable-card">
+          <span>02</span>
+          <strong>Kelembapan Udara</strong>
+          <small>Kelembapan relatif udara</small>
+        </div>
+
+        <div class="analysis-variable-card">
+          <span>03</span>
+          <strong>Curah Hujan</strong>
+          <small>Presipitasi harian</small>
+        </div>
+
+        <div class="analysis-variable-card">
+          <span>04</span>
+          <strong>Radiasi Matahari</strong>
+          <small>Radiasi gelombang pendek</small>
+        </div>
+
+      </div>
     </section>
+
+    <!-- RIWAYAT -->
+    <section id="panel-riwayat" class="panel history-panel">
+
+      <div class="history-heading">
+        <div>
+          <span class="eyebrow">03 / AKTIVITAS</span>
+          <h2>Riwayat Analisis</h2>
+          <p>Penelusuran yang tersimpan pada perangkat ini.</p>
+        </div>
+
+        <button
+          id="hapus-riwayat"
+          class="button secondary small-button"
+          type="button">
+          Hapus Riwayat
+        </button>
+      </div>
+
+      <div id="daftar-riwayat" class="history-list">
+        <p class="muted">Belum ada riwayat analisis.</p>
+      </div>
+
+    </section>
+
   </main>
-  <footer class="footer"><a class="logo" href="index.html">🌱 AgroMatch</a><p>Prototipe pendukung keputusan pertanian.</p></footer>
+
+  <footer class="footer">
+    <a class="logo" href="index.html">🌱 AgroMatch</a>
+    <p>Platform pendukung keputusan pertanian berbasis data agroklimat.</p>
+    <small>© 2026 AgroMatch · Jawa Barat</small>
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
