@@ -5246,3 +5246,190 @@ body.recommendation-page :is(.navbar,.menu),
 body.dashboard-page :is(.navbar,.menu) {
   font-family: var(--font-body);
 }
+
+
+/* =========================================
+   FINAL GLOBAL TYPE SCALE — ALL AGROMATCH PAGES
+   One heading family, one body family, one data style.
+   ========================================= */
+:root {
+  --am-font-heading: 'Manrope', Arial, sans-serif;
+  --am-font-body: 'DM Sans', Arial, sans-serif;
+  --am-font-number: 'Manrope', Arial, sans-serif;
+  --am-size-body: 15px;
+  --am-size-small: 13px;
+  --am-size-label: 13px;
+}
+body.home-page,
+body.dashboard-page,
+body.analysis-page,
+body.recommendation-page {
+  font-family: var(--am-font-body) !important;
+  font-size: var(--am-size-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.home-page h1,
+body.home-page h2,
+body.home-page h3,
+body.home-page h4,
+body.dashboard-page h1,
+body.dashboard-page h2,
+body.dashboard-page h3,
+body.dashboard-page h4,
+body.analysis-page h1,
+body.analysis-page h2,
+body.analysis-page h3,
+body.analysis-page h4,
+body.recommendation-page h1,
+body.recommendation-page h2,
+body.recommendation-page h3,
+body.recommendation-page h4 {
+  font-family: var(--am-font-heading) !important;
+  font-style: normal !important;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+body.home-page h1,
+body.dashboard-page h1,
+body.analysis-page h1,
+body.recommendation-page h1 {
+  font-size: clamp(2.15rem, 4vw, 3.35rem);
+  font-weight: 800;
+}
+body.home-page h2,
+body.dashboard-page h2,
+body.analysis-page h2,
+body.recommendation-page h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+}
+body.home-page h3,
+body.dashboard-page h3,
+body.analysis-page h3,
+body.recommendation-page h3 {
+  font-size: 1.12rem;
+  font-weight: 750;
+}
+body.home-page h4,
+body.dashboard-page h4,
+body.analysis-page h4,
+body.recommendation-page h4 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+body.home-page p,
+body.home-page li,
+body.home-page label,
+body.home-page small,
+body.home-page input,
+body.home-page select,
+body.home-page textarea,
+body.home-page button,
+body.home-page a,
+body.dashboard-page p,
+body.dashboard-page li,
+body.dashboard-page label,
+body.dashboard-page small,
+body.dashboard-page input,
+body.dashboard-page select,
+body.dashboard-page textarea,
+body.dashboard-page button,
+body.dashboard-page a,
+body.analysis-page p,
+body.analysis-page li,
+body.analysis-page label,
+body.analysis-page small,
+body.analysis-page input,
+body.analysis-page select,
+body.analysis-page textarea,
+body.analysis-page button,
+body.analysis-page a,
+body.recommendation-page p,
+body.recommendation-page li,
+body.recommendation-page label,
+body.recommendation-page small,
+body.recommendation-page input,
+body.recommendation-page select,
+body.recommendation-page textarea,
+body.recommendation-page button,
+body.recommendation-page a {
+  font-family: var(--am-font-body) !important;
+}
+body.home-page p,
+body.dashboard-page p,
+body.analysis-page p,
+body.recommendation-page p {
+  font-size: .94rem;
+  line-height: 1.7;
+}
+body.home-page label,
+body.dashboard-page label,
+body.analysis-page label,
+body.recommendation-page label {
+  font-size: var(--am-size-label);
+  font-weight: 650;
+  line-height: 1.45;
+}
+body.home-page small,
+body.dashboard-page small,
+body.analysis-page small,
+body.recommendation-page small,
+body.home-page .caption,
+body.dashboard-page .caption,
+body.analysis-page .caption,
+body.recommendation-page .caption {
+  font-size: var(--am-size-small);
+  line-height: 1.5;
+}
+body.home-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.dashboard-result-stat strong,.dashboard-result-highlight strong,.tanggal-rekomendasi h1),
+body.dashboard-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.dashboard-result-stat strong,.dashboard-result-highlight strong,.tanggal-rekomendasi h1),
+body.analysis-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.dashboard-result-stat strong,.dashboard-result-highlight strong,.tanggal-rekomendasi h1),
+body.recommendation-page :is(.modern-stat strong,.analysis-stat strong,.dashboard-metric strong,.dashboard-period strong,.detail-item strong,.dashboard-result-stat strong,.dashboard-result-highlight strong,.tanggal-rekomendasi h1) {
+  font-family: var(--am-font-number) !important;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+}
+body.home-page :is(.dashboard-table,.dashboard-bar-row strong,.dashboard-period strong),
+body.dashboard-page :is(.dashboard-table,.dashboard-bar-row strong,.dashboard-period strong),
+body.analysis-page :is(.dashboard-table,.dashboard-bar-row strong,.dashboard-period strong),
+body.recommendation-page :is(.dashboard-table,.dashboard-bar-row strong,.dashboard-period strong) {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+body.home-page :is(.eyebrow,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow),
+body.dashboard-page :is(.eyebrow,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow),
+body.analysis-page :is(.eyebrow,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow),
+body.recommendation-page :is(.eyebrow,.dashboard-eyebrow,.editorial-label,.recommendation-eyebrow) {
+  font-family: var(--am-font-body) !important;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  line-height: 1.45;
+}
+body.home-page .navbar,
+body.dashboard-page .navbar,
+body.analysis-page .navbar,
+body.recommendation-page .navbar {
+  font-family: var(--am-font-body) !important;
+}
+@media (max-width: 700px) {
+  body.home-page,
+  body.dashboard-page,
+  body.analysis-page,
+  body.recommendation-page { font-size: 14px; }
+  body.home-page h1,
+  body.dashboard-page h1,
+  body.analysis-page h1,
+  body.recommendation-page h1 { font-size: clamp(2rem, 8vw, 2.65rem); }
+  body.home-page h2,
+  body.dashboard-page h2,
+  body.analysis-page h2,
+  body.recommendation-page h2 { font-size: 1.35rem; }
+  body.home-page p,
+  body.dashboard-page p,
+  body.analysis-page p,
+  body.recommendation-page p { font-size: .9rem; }
+}
