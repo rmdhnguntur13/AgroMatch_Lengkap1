@@ -33,7 +33,8 @@
       <div class="dashboard-period">
         <span>PERIODE DATA</span>
         <strong id="periode-data">2000–2024</strong>
-        <small>Data historis · bukan prakiraan cuaca langsung</small>
+        <small>Rentang data iklim historis</small>
+        <small class="dashboard-period-note">Simulasi siklus tanam lengkap: <strong id="periode-simulasi">2000–2024</strong></small>
       </div>
     </header>
 
@@ -99,11 +100,11 @@
       </div>
     </section>
 
-    <div class="dashboard-disclaimer"><strong>Catatan metodologi</strong><p>Dashboard ini merangkum data simulasi AgroMatch periode 2000–2024. Rekomendasi ditentukan berdasarkan defisit iklim rata-rata terendah pada data historis. Hasil merupakan informasi pendukung, bukan jaminan kondisi cuaca atau hasil panen pada musim mendatang.</p></div>
+    <div class="dashboard-disclaimer"><strong>Catatan metodologi</strong><p>Dashboard menyajikan data iklim historis 2000–2025. Perhitungan rekomendasi menggunakan simulasi tahun tanam 2000–2024 agar setiap siklus pertumbuhan memiliki data harian yang lengkap. Kandidat dipilih berdasarkan defisit iklim rata-rata terendah. Hasil merupakan informasi pendukung, bukan prakiraan cuaca atau jaminan hasil panen.</p></div>
   </main>
 
   <footer class="modern-footer">
-    <div class="modern-footer-inner"><a class="logo" href="index.html"><span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span></a><p>Memahami kondisi agroklimat untuk keputusan tanam yang lebih terarah.</p></div>
+    <div class="modern-footer-top"><div><a class="logo" href="index.html"><span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span></a><p>Climate × Land × Crops</p></div><nav class="modern-footer-links" aria-label="Navigasi halaman"><a href="index.html">Beranda</a><a href="dashboard.html">Dashboard</a><a href="analisis.html">Analisis</a><a href="rekomendasi.html">Rekomendasi</a></nav></div>
     <div class="modern-footer-bottom"><span>© 2026 AgroMatch</span><span>Agroclimate Intelligence Platform</span></div>
   </footer>
 
@@ -183,6 +184,7 @@
         const wilayah = [...new Set(data.rekomendasi.map(item => item.Wilayah))].sort((a,b) => a.localeCompare(b, "id"));
         const tanaman = [...new Set(data.rekomendasi.map(item => item.Tanaman))].sort((a,b) => a.localeCompare(b, "id"));
         document.getElementById("periode-data").textContent = data.metadata.periode_data;
+        document.getElementById("periode-simulasi").textContent = data.metadata.periode_simulasi_tanam || "2000–2024";
         document.getElementById("total-wilayah").textContent = data.metadata.jumlah_wilayah;
         document.getElementById("total-tanaman").textContent = data.metadata.jumlah_tanaman;
         document.getElementById("total-rekomendasi").textContent = data.metadata.jumlah_rekomendasi;
