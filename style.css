@@ -4679,3 +4679,332 @@ body.home-page .modern-section-heading p { color: var(--ag-muted); }
   body.dashboard-page .dashboard-disclaimer { margin-top: 20px; }
   body.dashboard-page .modern-footer { padding-left: 18px; padding-right: 18px; }
 }
+
+
+/* =========================================
+   INNER PAGES — MATCH DASHBOARD TYPOGRAPHY
+   ========================================= */
+body.analysis-page,
+body.recommendation-page {
+  font-family: 'DM Sans', Arial, sans-serif;
+  background: #e9e9e1;
+  color: #2d3d32;
+}
+body.analysis-page h1,
+body.analysis-page h2,
+body.analysis-page h3,
+body.recommendation-page h1,
+body.recommendation-page h2,
+body.recommendation-page h3 {
+  font-family: 'Manrope', sans-serif;
+  letter-spacing: -.035em;
+}
+body.analysis-page .page-wrap,
+body.recommendation-page .recommendation-wrap {
+  width: min(1320px, calc(100% - 72px));
+  max-width: 1320px;
+  padding-top: 38px;
+  padding-bottom: 64px;
+}
+
+/* Hero panels follow the dark dashboard header */
+body.analysis-page .editorial-hero,
+body.recommendation-page .recommendation-hero {
+  display: grid;
+  grid-template-columns: minmax(0,1.05fr) minmax(280px,.95fr);
+  gap: 24px;
+  min-height: 0;
+  align-items: stretch;
+  margin-bottom: 20px;
+  padding: 28px;
+  background: #263f34;
+  border-radius: 16px;
+  box-shadow: 0 14px 30px rgba(29,48,38,.12);
+}
+body.analysis-page .editorial-hero-content,
+body.recommendation-page .recommendation-hero-content {
+  align-self: center;
+  padding: 12px 8px;
+}
+body.analysis-page .editorial-label,
+body.recommendation-page .recommendation-eyebrow {
+  color: #b7c7ad;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .66rem;
+  letter-spacing: .15em;
+  margin-bottom: 14px;
+}
+body.analysis-page .editorial-hero h1,
+body.recommendation-page .recommendation-hero h1 {
+  color: #f2f0e6;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.25rem,4vw,3.45rem);
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: 1.12;
+  margin-bottom: 15px;
+}
+body.analysis-page .editorial-hero h1 em,
+body.recommendation-page .recommendation-hero h1 em {
+  color: #c0cda9;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+}
+body.analysis-page .editorial-hero-content p,
+body.recommendation-page .recommendation-hero-content > p {
+  color: #d0d8ce;
+  max-width: 620px;
+  font-size: .91rem;
+  line-height: 1.75;
+  margin: 0 0 20px;
+}
+body.analysis-page .editorial-cta,
+body.recommendation-page .recommendation-cta {
+  background: #d5ddc9;
+  color: #263f34 !important;
+  border-radius: 7px;
+  padding: 12px 17px;
+  font: 800 .82rem 'DM Sans',sans-serif;
+}
+body.analysis-page .editorial-cta:hover,
+body.recommendation-page .recommendation-cta:hover {
+  background: #e4e9dc;
+}
+body.analysis-page .editorial-hero-image,
+body.recommendation-page .recommendation-hero-image {
+  min-height: 290px;
+  height: 100%;
+  border-radius: 11px;
+  background-position: center;
+}
+body.analysis-page .hero-image-caption,
+body.recommendation-page .recommendation-image-caption {
+  left: 20px;
+  bottom: 19px;
+}
+body.analysis-page .hero-image-caption strong,
+body.recommendation-page .recommendation-image-caption strong {
+  font-family: 'Manrope',sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+/* Overview cards like dashboard metrics */
+body.analysis-page .analysis-overview {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 12px;
+  border: 0;
+  padding: 0;
+  margin: 0 0 18px;
+}
+body.analysis-page .analysis-stat {
+  min-width: 0;
+  padding: 17px 20px;
+  gap: 14px;
+  background: #f4f3ec;
+  border: 1px solid #d9ddd2;
+  border-radius: 12px;
+}
+body.analysis-page .analysis-stat:first-child { padding-left: 20px; }
+body.analysis-page .analysis-stat:last-child { border-right: 1px solid #d9ddd2; }
+body.analysis-page .analysis-stat strong {
+  color: #314f3d;
+  font: 800 1.75rem 'Manrope',sans-serif;
+}
+body.analysis-page .analysis-stat div span { color: #69766b; }
+
+/* Input and result panels share dashboard surface */
+body.analysis-page .analysis-form-panel,
+body.analysis-page .result-panel,
+body.recommendation-page .recommendation-form,
+body.recommendation-page .recommendation-results-section .hasil-utama,
+body.recommendation-page .recommendation-results-section .alternatif-tanam,
+body.recommendation-page .recommendation-results-section .pesan-kosong {
+  background: #f4f3ec;
+  border: 1px solid #d9ddd2;
+  border-radius: 12px;
+  box-shadow: 0 5px 16px rgba(35,51,40,.045);
+}
+body.analysis-page .analysis-form-panel,
+body.analysis-page .result-panel { padding: 24px; }
+body.analysis-page .analysis-section-heading h2,
+body.recommendation-page .analysis-section-heading h2,
+body.recommendation-page .recommendation-intro h2 {
+  color: #293f32;
+  font: 800 1.4rem 'Manrope',sans-serif;
+  letter-spacing: -.035em;
+}
+body.analysis-page .analysis-section-heading p,
+body.recommendation-page .analysis-section-heading p,
+body.recommendation-page .recommendation-intro p {
+  color: #737d73;
+  font-size: .88rem;
+}
+body.analysis-page .eyebrow,
+body.recommendation-page .eyebrow {
+  color: #71816f;
+  font-family: 'DM Sans',sans-serif;
+  font-size: .66rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+/* Three analysis fields line up on desktop */
+body.analysis-page #form-analisis.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: end;
+  column-gap: 16px;
+  row-gap: 16px;
+}
+body.analysis-page #form-analisis .field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+body.analysis-page #form-analisis .field label,
+body.recommendation-page .recommendation-form label {
+  color: #43574a;
+  font: 700 .82rem 'DM Sans',sans-serif;
+}
+body.analysis-page #form-analisis .field small {
+  min-height: 34px;
+  color: #788176;
+  font-size: .72rem;
+  line-height: 1.45;
+}
+body.analysis-page #form-analisis .field select,
+body.analysis-page #form-analisis .field input,
+body.recommendation-page .recommendation-form select {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 13px;
+  border: 1px solid #d3d9cd;
+  border-radius: 8px;
+  background: #eeefe7;
+  color: #2e4033;
+  font: 500 .88rem 'DM Sans',sans-serif;
+}
+body.analysis-page #form-analisis > button {
+  grid-column: 1/-1;
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  background: #405e49;
+  color: #f5f4ed;
+  font: 800 .86rem 'DM Sans',sans-serif;
+}
+body.analysis-page #form-analisis > button:hover { background: #304b39; }
+
+/* Recommendation input fields and action share one baseline */
+body.recommendation-page .recommendation-intro { margin: 22px 0 16px; }
+body.recommendation-page .recommendation-intro h2 { margin: 7px 0; }
+body.recommendation-page .recommendation-form {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto;
+  align-items: end;
+  gap: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+body.recommendation-page .recommendation-form .form-group {
+  min-width: 0;
+  width: 100%;
+  gap: 8px;
+}
+body.recommendation-page .recommendation-form select { min-height: 48px; }
+body.recommendation-page .recommendation-form .btn-rekomendasi {
+  min-height: 48px;
+  border-radius: 8px;
+  padding: 0 20px;
+  background: #405e49;
+  font: 800 .82rem 'DM Sans',sans-serif;
+  white-space: nowrap;
+}
+body.recommendation-page .recommendation-form .btn-rekomendasi:hover { background: #304b39; }
+
+/* Result typography aligned with dashboard */
+body.recommendation-page .hasil-utama h2,
+body.recommendation-page .alternatif-tanam h3,
+body.recommendation-page .tanggal-rekomendasi h1 {
+  font-family: 'Manrope',sans-serif;
+  font-weight: 800;
+  color: #314f3d;
+}
+body.recommendation-page .tanggal-rekomendasi {
+  background: #e5e9dd;
+  border-left-color: #718a70;
+  border-radius: 9px;
+}
+body.recommendation-page .detail-item {
+  background: #eeefe8;
+  border-color: #dfe2d8;
+  border-radius: 9px;
+}
+body.recommendation-page .detail-item strong {
+  color: #344e3a;
+  font-family: 'Manrope',sans-serif;
+}
+
+/* Tablet and mobile stacking */
+@media (max-width: 900px) {
+  body.analysis-page .editorial-hero,
+  body.recommendation-page .recommendation-hero {
+    grid-template-columns: minmax(0,1fr) minmax(220px,.8fr);
+    gap: 16px;
+    padding: 22px;
+  }
+  body.analysis-page #form-analisis.form-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  body.analysis-page #form-analisis .field small { min-height: 0; }
+}
+@media (max-width: 700px) {
+  body.analysis-page .page-wrap,
+  body.recommendation-page .recommendation-wrap {
+    width: calc(100% - 30px);
+    padding-top: 24px;
+    padding-bottom: 52px;
+  }
+  body.analysis-page .editorial-hero,
+  body.recommendation-page .recommendation-hero {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 16px;
+    border-radius: 12px;
+  }
+  body.analysis-page .editorial-hero h1,
+  body.recommendation-page .recommendation-hero h1 {
+    font-size: clamp(2rem,8.5vw,2.7rem);
+  }
+  body.analysis-page .editorial-hero-image,
+  body.recommendation-page .recommendation-hero-image {
+    min-height: 205px;
+  }
+  body.analysis-page .analysis-overview { grid-template-columns: 1fr 1fr; }
+  body.analysis-page .analysis-stat { padding: 14px; }
+  body.analysis-page .analysis-stat:last-child { grid-column: 1/-1; }
+  body.analysis-page .analysis-form-panel,
+  body.analysis-page .result-panel { padding: 19px 16px; }
+  body.analysis-page #form-analisis.form-grid { grid-template-columns: 1fr; }
+  body.analysis-page #form-analisis > button { grid-column: 1; }
+  body.analysis-page #form-analisis .field small { min-height: 0; }
+  body.recommendation-page .recommendation-form {
+    grid-template-columns: 1fr;
+    padding: 19px 16px;
+    gap: 13px;
+  }
+  body.recommendation-page .recommendation-form .btn-rekomendasi { width: 100%; }
+  body.recommendation-page .detail-hasil { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  body.recommendation-page .recommendation-form {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  body.recommendation-page .recommendation-form .btn-rekomendasi {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+}
