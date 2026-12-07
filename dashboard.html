@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard ringkasan agroklimat dan simulasi waktu tanam untuk 27 kabupaten/kota di Jawa Barat.">
+  <title>Dashboard Agroklimat | AgroMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+  <nav class="navbar">
+    <a class="logo" href="index.html"><span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <div class="menu">
+      <a href="index.html">Beranda</a>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="analisis.html">Analisis</a>
+      <a href="rekomendasi.html">Rekomendasi</a>
+      <a class="nav-cta" href="#filter-dashboard">Jelajahi data <span>↗</span></a>
+    </div>
+  </nav>
+
+  <main class="dashboard-wrap">
+    <header class="dashboard-heading">
+      <div>
+        <span class="dashboard-eyebrow">AGROMATCH — AGROCLIMATE OVERVIEW</span>
+        <h1>Data iklim untuk<br><em>keputusan yang lebih tepat.</em></h1>
+        <p>Ringkasan hasil simulasi agroklimat dan rekomendasi waktu tanam berdasarkan data historis di seluruh kabupaten/kota Jawa Barat.</p>
+      </div>
+      <div class="dashboard-period">
+        <span>PERIODE DATA</span>
+        <strong id="periode-data">2000–2024</strong>
+        <small>Data historis · bukan prakiraan cuaca langsung</small>
+      </div>
+    </header>
+
+    <section class="dashboard-metrics" aria-label="Ringkasan data">
+      <article class="dashboard-metric"><span>Wilayah dianalisis</span><strong id="total-wilayah">—</strong><small>Kabupaten/kota Jawa Barat</small></article>
+      <article class="dashboard-metric"><span>Komoditas</span><strong id="total-tanaman">—</strong><small>Tanaman pangan dan hortikultura</small></article>
+      <article class="dashboard-metric"><span>Rekomendasi utama</span><strong id="total-rekomendasi">—</strong><small>Kombinasi wilayah dan tanaman</small></article>
+      <article class="dashboard-metric"><span>Alternatif waktu tanam</span><strong id="total-alternatif">—</strong><small>Lima kandidat per kombinasi</small></article>
+    </section>
+
+    <section class="dashboard-panel dashboard-filter-panel" id="filter-dashboard">
+      <div class="dashboard-section-title">
+        <div><span class="dashboard-eyebrow">JELAJAHI DATA</span><h2>Filter analisis</h2></div>
+        <p>Pilih wilayah dan komoditas untuk melihat ringkasan hasil simulasinya.</p>
+      </div>
+      <div class="dashboard-filters">
+        <label>Wilayah
+          <select id="filter-wilayah"><option value="">Memuat wilayah...</option></select>
+        </label>
+        <label>Komoditas
+          <select id="filter-tanaman"><option value="">Memuat komoditas...</option></select>
+        </label>
+        <button class="dashboard-reset" id="reset-filter" type="button">Atur ulang</button>
+      </div>
+    </section>
+
+    <section class="dashboard-results">
+      <div class="dashboard-panel dashboard-main-result">
+        <div class="dashboard-section-title compact">
+          <div><span class="dashboard-eyebrow">RINGKASAN TERPILIH</span><h2 id="judul-ringkasan">Kabupaten Bandung · Cabai</h2></div>
+          <span class="dashboard-tag">Peringkat utama</span>
+        </div>
+        <div class="dashboard-result-grid">
+          <div class="dashboard-result-highlight"><span>Rekomendasi waktu tanam</span><strong id="tanggal-utama">—</strong><small id="doy-utama">DOY —</small></div>
+          <div class="dashboard-result-stat"><span>ETc rata-rata</span><strong id="etc-utama">—</strong><small>mm per siklus tanam</small></div>
+          <div class="dashboard-result-stat"><span>Curah hujan rata-rata</span><strong id="hujan-utama">—</strong><small>mm per siklus tanam</small></div>
+          <div class="dashboard-result-stat"><span>Defisit air rata-rata</span><strong id="defisit-utama">—</strong><small>mm per siklus tanam</small></div>
+          <div class="dashboard-result-stat"><span>Hari mengalami defisit</span><strong id="hari-defisit">—</strong><small>hari per siklus tanam</small></div>
+        </div>
+        <p class="dashboard-note" id="cakupan-ringkasan">—</p>
+      </div>
+
+      <div class="dashboard-panel">
+        <div class="dashboard-section-title compact">
+          <div><span class="dashboard-eyebrow">PERBANDINGAN KOMODITAS</span><h2>Defisit air rata-rata</h2></div>
+        </div>
+        <p class="dashboard-chart-caption" id="caption-chart">Perbandingan defisit air untuk seluruh komoditas di wilayah terpilih.</p>
+        <div class="dashboard-bars" id="grafik-defisit" aria-live="polite"><p>Memuat grafik...</p></div>
+        <p class="dashboard-chart-footnote">Nilai lebih rendah menunjukkan defisit air rata-rata yang lebih kecil dalam simulasi.</p>
+      </div>
+    </section>
+
+    <section class="dashboard-panel dashboard-table-panel">
+      <div class="dashboard-section-title compact">
+        <div><span class="dashboard-eyebrow">KANDIDAT WAKTU TANAM</span><h2>Lima alternatif terbaik</h2></div>
+      </div>
+      <p class="dashboard-chart-caption">Alternatif diurutkan berdasarkan peringkat hasil simulasi pada kombinasi wilayah dan komoditas yang dipilih.</p>
+      <div class="dashboard-table-scroll">
+        <table class="dashboard-table">
+          <thead><tr><th>Peringkat</th><th>Waktu tanam</th><th>ETc (mm)</th><th>Hujan (mm)</th><th>Defisit (mm)</th><th>Hari defisit</th></tr></thead>
+          <tbody id="tabel-alternatif"><tr><td colspan="6">Memuat data...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="dashboard-disclaimer"><strong>Catatan metodologi</strong><p>Dashboard ini merangkum data simulasi AgroMatch periode 2000–2024. Rekomendasi ditentukan berdasarkan defisit iklim rata-rata terendah pada data historis. Hasil merupakan informasi pendukung, bukan jaminan kondisi cuaca atau hasil panen pada musim mendatang.</p></div>
+  </main>
+
+  <footer class="modern-footer">
+    <div class="modern-footer-inner"><a class="logo" href="index.html"><span class="logo-mark">✳</span> AgroMatch<span class="logo-period">.</span></a><p>Memahami kondisi agroklimat untuk keputusan tanam yang lebih terarah.</p></div>
+    <div class="modern-footer-bottom"><span>© 2026 AgroMatch</span><span>Agroclimate Intelligence Platform</span></div>
+  </footer>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".menu");
+    if (menuToggle && menu) {
+      menuToggle.addEventListener("click", function () {
+        menu.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", menu.classList.contains("active") ? "true" : "false");
+      });
+    }
+
+    const wilayahSelect = document.getElementById("filter-wilayah");
+    const tanamanSelect = document.getElementById("filter-tanaman");
+    const number = value => Number(value || 0).toLocaleString("id-ID", { maximumFractionDigits: 1 });
+    const fmt = value => number(value) + " mm";
+    let dataDashboard = null;
+
+    function isiPilihan(select, values, selected) {
+      select.innerHTML = "";
+      values.forEach(value => {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = value;
+        select.appendChild(option);
+      });
+      if (selected && values.includes(selected)) select.value = selected;
+    }
+
+    function renderDashboard() {
+      if (!dataDashboard) return;
+      const wilayah = wilayahSelect.value;
+      const tanaman = tanamanSelect.value;
+      const rekomendasi = dataDashboard.rekomendasi.find(item => item.Wilayah === wilayah && item.Tanaman === tanaman);
+      const alternatif = dataDashboard.top5
+        .filter(item => item.Wilayah === wilayah && item.Tanaman === tanaman)
+        .sort((a, b) => a.Peringkat - b.Peringkat);
+
+      document.getElementById("judul-ringkasan").textContent = wilayah + " · " + tanaman;
+      if (rekomendasi) {
+        document.getElementById("tanggal-utama").textContent = rekomendasi.Periode_Tanam;
+        document.getElementById("doy-utama").textContent = "DOY " + rekomendasi.DOY_Tanam;
+        document.getElementById("etc-utama").textContent = fmt(rekomendasi.ETc_Rata_rata_mm);
+        document.getElementById("hujan-utama").textContent = fmt(rekomendasi.Hujan_Rata_rata_mm);
+        document.getElementById("defisit-utama").textContent = fmt(rekomendasi.Defisit_Rata_rata_mm);
+        document.getElementById("hari-defisit").textContent = number(rekomendasi.Hari_Defisit_Rata_rata) + " hari";
+        document.getElementById("cakupan-ringkasan").textContent = "Dihitung dari " + rekomendasi.Jumlah_Tahun_Dianalisis + " tahun data historis untuk satu siklus pertumbuhan tanaman.";
+      } else {
+        document.getElementById("tanggal-utama").textContent = "Data belum tersedia";
+        ["doy-utama","etc-utama","hujan-utama","defisit-utama","hari-defisit","cakupan-ringkasan"].forEach(id => document.getElementById(id).textContent = "—");
+      }
+
+      const cropStats = dataDashboard.rekomendasi
+        .filter(item => item.Wilayah === wilayah)
+        .sort((a, b) => a.Defisit_Rata_rata_mm - b.Defisit_Rata_rata_mm);
+      const maxDeficit = Math.max(...cropStats.map(item => item.Defisit_Rata_rata_mm), 1);
+      document.getElementById("caption-chart").textContent = "Perbandingan defisit air rata-rata tujuh komoditas di " + wilayah + ".";
+      document.getElementById("grafik-defisit").innerHTML = cropStats.map(item => {
+        const width = Math.max(3, item.Defisit_Rata_rata_mm / maxDeficit * 100);
+        return '<div class="dashboard-bar-row"><span class="dashboard-bar-label">' + item.Tanaman + '</span><div class="dashboard-bar-track"><span style="width:' + width.toFixed(1) + '%"></span></div><strong>' + number(item.Defisit_Rata_rata_mm) + '</strong></div>';
+      }).join("");
+
+      document.getElementById("tabel-alternatif").innerHTML = alternatif.length ? alternatif.map(item =>
+        '<tr><td><span class="dashboard-rank">' + item.Peringkat + '</span></td><td><strong>' + item.Periode_Tanam + '</strong><small>DOY ' + item.DOY_Tanam + '</small></td><td>' + number(item.ETc_Rata_rata_mm) + '</td><td>' + number(item.Hujan_Rata_rata_mm) + '</td><td>' + number(item.Defisit_Rata_rata_mm) + '</td><td>' + number(item.Hari_Defisit_Rata_rata) + '</td></tr>'
+      ).join("") : '<tr><td colspan="6">Belum ada alternatif untuk pilihan ini.</td></tr>';
+    }
+
+    fetch("./data/simulasi_waktu_tanam.json")
+      .then(response => {
+        if (!response.ok) throw new Error("Data simulasi tidak dapat dimuat.");
+        return response.json();
+      })
+      .then(data => {
+        dataDashboard = data;
+        const wilayah = [...new Set(data.rekomendasi.map(item => item.Wilayah))].sort((a,b) => a.localeCompare(b, "id"));
+        const tanaman = [...new Set(data.rekomendasi.map(item => item.Tanaman))].sort((a,b) => a.localeCompare(b, "id"));
+        document.getElementById("periode-data").textContent = data.metadata.periode_data;
+        document.getElementById("total-wilayah").textContent = data.metadata.jumlah_wilayah;
+        document.getElementById("total-tanaman").textContent = data.metadata.jumlah_tanaman;
+        document.getElementById("total-rekomendasi").textContent = data.metadata.jumlah_rekomendasi;
+        document.getElementById("total-alternatif").textContent = data.metadata.jumlah_alternatif;
+        isiPilihan(wilayahSelect, wilayah, "Kabupaten Bogor");
+        isiPilihan(tanamanSelect, tanaman, "Cabai");
+        renderDashboard();
+      })
+      .catch(error => {
+        document.getElementById("grafik-defisit").innerHTML = '<p class="dashboard-error">Data dashboard belum dapat dimuat. Pastikan file simulasi tersedia di folder data.</p>';
+        document.getElementById("tabel-alternatif").innerHTML = '<tr><td colspan="6">Data belum dapat dimuat.</td></tr>';
+        console.error(error);
+      });
+
+    wilayahSelect.addEventListener("change", renderDashboard);
+    tanamanSelect.addEventListener("change", renderDashboard);
+    document.getElementById("reset-filter").addEventListener("click", function () {
+      wilayahSelect.value = "Kabupaten Bogor";
+      tanamanSelect.value = "Cabai";
+      renderDashboard();
+    });
+  });
+  </script>
+</body>
+</html>
