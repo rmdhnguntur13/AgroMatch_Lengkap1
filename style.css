@@ -5105,3 +5105,69 @@ body.analysis-page .disclaimer {
     min-height: 34px;
   }
 }
+
+
+/* DEFINITIVE ANALYSIS FORM GRID — no helper text under individual fields */
+body.analysis-page #form-analisis.form-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  align-items: start !important;
+  column-gap: 18px !important;
+  row-gap: 16px !important;
+}
+body.analysis-page #form-analisis.form-grid > .field {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: stretch !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 9px !important;
+}
+body.analysis-page #form-analisis.form-grid > .field > label {
+  display: block !important;
+  height: 22px !important;
+  min-height: 22px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 22px !important;
+  white-space: nowrap !important;
+}
+body.analysis-page #form-analisis.form-grid > .field > select,
+body.analysis-page #form-analisis.form-grid > .field > input {
+  display: block !important;
+  width: 100% !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  max-height: 50px !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 13px !important;
+}
+body.analysis-page #form-analisis > .analysis-form-note {
+  grid-column: 1/-1 !important;
+  margin: 0 !important;
+  padding: 11px 14px !important;
+  border-left: 3px solid #82977b !important;
+  border-radius: 0 7px 7px 0 !important;
+  background: #e7ebe1 !important;
+  color: #596b5d !important;
+  font: 400 .78rem/1.55 'DM Sans',sans-serif !important;
+}
+body.analysis-page #form-analisis > button {
+  grid-column: 1/-1 !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  min-height: 50px !important;
+  margin: 0 !important;
+}
+@media (max-width: 760px) {
+  body.analysis-page #form-analisis.form-grid {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+  body.analysis-page #form-analisis.form-grid > .field > label {
+    white-space: normal !important;
+  }
+}
