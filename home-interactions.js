@@ -2,7 +2,6 @@
   "use strict";
   const modal = document.getElementById("agro-info-modal");
   if (!modal) return;
-  const titleId = document.getElementById("agro-modal-title");
   const body = document.getElementById("agro-modal-body");
   const kicker = document.getElementById("agro-modal-kicker");
   const closeButtons = modal.querySelectorAll("[data-modal-close]");
@@ -22,7 +21,6 @@
 
   function open(title, label, content, trigger) {
     lastTrigger = trigger;
-    titleId.textContent = title;
     kicker.textContent = label;
     body.innerHTML = content;
     modal.classList.add("is-open");
