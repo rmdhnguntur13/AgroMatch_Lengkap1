@@ -5008,3 +5008,100 @@ body.recommendation-page .detail-item strong {
     width: 100%;
   }
 }
+
+
+/* ANALYSIS PAGE — FINAL COLOR BALANCE + TRUE FIELD ALIGNMENT */
+body.analysis-page {
+  background: #e7e8df;
+  color: #304237;
+}
+body.analysis-page .page-wrap { color: #304237; }
+body.analysis-page .analysis-form-panel,
+body.analysis-page .result-panel {
+  background: #f1f1e9;
+  border: 1px solid #d4dbd0;
+  border-radius: 14px;
+  box-shadow: 0 7px 20px rgba(35,51,40,.055);
+}
+body.analysis-page .analysis-section-heading h2,
+body.analysis-page .analysis-variable-section .analysis-section-heading h2 {
+  color: #2b4435;
+}
+body.analysis-page .analysis-section-heading p,
+body.analysis-page .analysis-variable-section .analysis-section-heading p {
+  color: #68776b;
+}
+body.analysis-page .analysis-overview .analysis-stat {
+  background: #f1f1e9;
+  border-color: #d4dbd0;
+  box-shadow: 0 5px 15px rgba(35,51,40,.04);
+}
+body.analysis-page .analysis-stat-icon { color: #718a70; }
+body.analysis-page .analysis-stat strong { color: #2d503b; }
+body.analysis-page .analysis-stat div span { color: #69766b; }
+body.analysis-page .analysis-variable-card {
+  background: #f1f1e9;
+  border: 1px solid #d4dbd0;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(35,51,40,.035);
+}
+body.analysis-page .analysis-variable-card span { color: #7b9278; }
+body.analysis-page .analysis-variable-card strong { color: #304b39; }
+body.analysis-page .analysis-variable-card small { color: #6d786e; }
+body.analysis-page .analysis-result-divider { background: #d8ded3; }
+body.analysis-page .result-panel h2,
+body.analysis-page .result-panel h3 { color: #2d4938; }
+body.analysis-page .score-circle {
+  background: #dfe6d9;
+  color: #2d503b;
+}
+body.analysis-page .status-pill {
+  background: #dfe9dc;
+  color: #365d43;
+}
+body.analysis-page .disclaimer {
+  background: #e8e9df;
+  border: 1px solid #d6dbcf;
+  color: #596a5c;
+}
+
+/* All three controls use fixed shared rows:
+   label / control / helper text-or-empty-space */
+@media (min-width: 901px) {
+  body.analysis-page #form-analisis.form-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    align-items: stretch;
+  }
+  body.analysis-page #form-analisis .field {
+    display: grid;
+    grid-template-rows: 22px 48px 34px;
+    align-content: start;
+    gap: 7px;
+    min-width: 0;
+  }
+  body.analysis-page #form-analisis .field label {
+    grid-row: 1;
+    align-self: center;
+    line-height: 22px;
+    white-space: nowrap;
+  }
+  body.analysis-page #form-analisis .field select,
+  body.analysis-page #form-analisis .field input {
+    grid-row: 2;
+    align-self: stretch;
+    height: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
+  }
+  body.analysis-page #form-analisis .field small {
+    grid-row: 3;
+    align-self: start;
+    min-height: 34px;
+    margin: 0;
+  }
+  body.analysis-page #form-analisis .field:nth-child(2)::after {
+    content: "";
+    grid-row: 3;
+    min-height: 34px;
+  }
+}
