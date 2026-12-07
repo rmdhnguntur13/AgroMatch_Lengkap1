@@ -56,7 +56,9 @@ df_top5 = df_top5[kolom]
 # Ubah NaN menjadi None agar JSON valid
 data = {
     "metadata": {
-        "periode_data": "2000–2024",
+        "periode_data": "2000–2025",
+        "periode_simulasi_tanam": "2000–2024",
+        "catatan_periode": "Data iklim historis mencakup 2000–2025. Simulasi tahun tanam dibatasi sampai 2024 agar seluruh siklus pertumbuhan memiliki data harian yang lengkap.",
         "jumlah_wilayah": 27,
         "jumlah_tanaman": 7,
         "metode": "Pemilihan DOY berdasarkan defisit iklim rata-rata terendah",
