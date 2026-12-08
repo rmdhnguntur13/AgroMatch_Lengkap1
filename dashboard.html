@@ -27,8 +27,8 @@
     <header class="dashboard-heading">
       <div>
         <span class="dashboard-eyebrow">AGROMATCH — AGROCLIMATE OVERVIEW</span>
-        <h1>Data iklim untuk<br><em>keputusan yang lebih tepat.</em></h1>
-        <p>Ringkasan hasil simulasi agroklimat dan rekomendasi waktu tanam berdasarkan data historis di seluruh kabupaten/kota Jawa Barat.</p>
+        <h1>Kenali kondisi iklim.<br><em>Rencanakan waktu tanam.</em></h1>
+        <p>Jelajahi ringkasan iklim dan hasil simulasi waktu tanam untuk tujuh komoditas di 27 kabupaten/kota Jawa Barat.</p>
       </div>
       <div class="dashboard-period">
         <span>PERIODE DATA</span>
@@ -48,7 +48,7 @@
     <section class="dashboard-panel dashboard-filter-panel" id="filter-dashboard">
       <div class="dashboard-section-title">
         <div><span class="dashboard-eyebrow">JELAJAHI DATA</span><h2>Filter analisis</h2></div>
-        <p>Pilih wilayah dan komoditas untuk melihat ringkasan hasil simulasinya.</p>
+        <p>Pilih wilayah dan komoditas untuk melihat perkiraan kebutuhan air, curah hujan, dan defisit iklim dari simulasi.</p>
       </div>
       <div class="dashboard-filters">
         <label>Wilayah
@@ -69,9 +69,9 @@
         </div>
         <div class="dashboard-result-grid">
           <div class="dashboard-result-highlight"><span>Rekomendasi waktu tanam</span><strong id="tanggal-utama">—</strong><small id="doy-utama">DOY —</small></div>
-          <div class="dashboard-result-stat"><span>ETc rata-rata</span><strong id="etc-utama">—</strong><small>mm per siklus tanam</small></div>
+          <div class="dashboard-result-stat"><span>Perkiraan kebutuhan air tanaman (ETc)</span><strong id="etc-utama">—</strong><small>mm per siklus tanam</small></div>
           <div class="dashboard-result-stat"><span>Curah hujan rata-rata</span><strong id="hujan-utama">—</strong><small>mm per siklus tanam</small></div>
-          <div class="dashboard-result-stat"><span>Defisit air rata-rata</span><strong id="defisit-utama">—</strong><small>mm per siklus tanam</small></div>
+          <div class="dashboard-result-stat"><span>Perkiraan defisit iklim</span><strong id="defisit-utama">—</strong><small>mm per siklus tanam</small></div>
           <div class="dashboard-result-stat"><span>Hari mengalami defisit</span><strong id="hari-defisit">—</strong><small>hari per siklus tanam</small></div>
         </div>
         <p class="dashboard-note" id="cakupan-ringkasan">—</p>
@@ -83,7 +83,7 @@
         </div>
         <p class="dashboard-chart-caption" id="caption-chart">Perbandingan defisit air untuk seluruh komoditas di wilayah terpilih.</p>
         <div class="dashboard-bars" id="grafik-defisit" aria-live="polite"><p>Memuat grafik...</p></div>
-        <p class="dashboard-chart-footnote">Nilai lebih rendah menunjukkan defisit air rata-rata yang lebih kecil dalam simulasi.</p>
+        <p class="dashboard-chart-footnote">Nilai lebih rendah menunjukkan perkiraan kebutuhan air yang tidak tertutupi hujan lebih kecil dalam simulasi. Ini bukan pengukuran kekurangan air aktual di lahan.</p>
       </div>
     </section>
 
@@ -94,13 +94,13 @@
       <p class="dashboard-chart-caption">Alternatif diurutkan berdasarkan peringkat hasil simulasi pada kombinasi wilayah dan komoditas yang dipilih.</p>
       <div class="dashboard-table-scroll">
         <table class="dashboard-table">
-          <thead><tr><th>Peringkat</th><th>Waktu tanam</th><th>ETc (mm)</th><th>Hujan (mm)</th><th>Defisit (mm)</th><th>Hari defisit</th></tr></thead>
+          <thead><tr><th>Peringkat</th><th>Waktu tanam</th><th>Kebutuhan air/ETc (mm)</th><th>Curah hujan (mm)</th><th>Perkiraan defisit (mm)</th><th>Hari dengan defisit</th></tr></thead>
           <tbody id="tabel-alternatif"><tr><td colspan="6">Memuat data...</td></tr></tbody>
         </table>
       </div>
     </section>
 
-    <div class="dashboard-disclaimer"><strong>Catatan metodologi</strong><p>Dashboard menyajikan data iklim historis 2000–2025. Perhitungan rekomendasi menggunakan simulasi tahun tanam 2000–2024 agar setiap siklus pertumbuhan memiliki data harian yang lengkap. Kandidat dipilih berdasarkan defisit iklim rata-rata terendah. Hasil merupakan informasi pendukung, bukan prakiraan cuaca atau jaminan hasil panen.</p></div>
+    <div class="dashboard-disclaimer"><strong>Catatan metodologi</strong><p>Data iklim historis tersedia untuk 2000–2025. Simulasi waktu tanam menggunakan tahun tanam 2000–2024 agar setiap siklus pertumbuhan memiliki data harian lengkap. Waktu tanam utama dipilih karena memiliki perkiraan defisit iklim rata-rata paling rendah. ETc adalah perkiraan kebutuhan air tanaman; defisit iklim adalah selisih kebutuhan air yang tidak tertutupi hujan dalam perhitungan sederhana. Hasil ini bukan prakiraan cuaca, pengukuran kondisi air aktual di lahan, atau jaminan hasil panen. Simulasi belum memperhitungkan simpanan air tanah, hujan efektif, limpasan, dan irigasi.</p></div>
   </main>
 
   <footer class="modern-footer">
