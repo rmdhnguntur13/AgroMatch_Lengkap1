@@ -1168,19 +1168,15 @@ function tampilkanHasilAnalisis(
     );
 
     hasilKeterangan.innerHTML = `
-      Analisis agroklimat <strong>${escapeHtml(namaWilayah)}</strong>
-      untuk tanaman <strong>${escapeHtml(namaTanaman)}</strong>,
-      dengan tanggal mulai tanam
-      <strong>${tanggalTampilan}</strong>.
-      Tanggal dan bulan tersebut diterapkan pada setiap tahun
-      dalam data historis.
-      Periode pertumbuhan yang dianalisis adalah
-      <strong>${parameterTanaman.umur} hari</strong>.
-      Analisis menggunakan <strong>${statistikSiklus.jumlahSiklus}
-      siklus tanam historis</strong> yang memiliki data lengkap,
-      pada periode tahun
+      Analisis kesesuaian iklim untuk <strong>${escapeHtml(namaTanaman)}</strong>
+      di <strong>${escapeHtml(namaWilayah)}</strong>, dengan tanggal awal
+      <strong>${tanggalTampilan}</strong>. Tanggal dan bulan ini diterapkan
+      pada setiap tahun dalam data historis. Perhitungan mencakup satu
+      siklus pertumbuhan selama <strong>${parameterTanaman.umur} hari</strong>.
+      Hasil diringkas dari <strong>${statistikSiklus.jumlahSiklus} siklus tanam
+      historis</strong> yang memiliki data lengkap pada periode
       <strong>${statistikSiklus.tahunAwal}–${statistikSiklus.tahunAkhir}</strong>.
-      Skor akhir dihitung dari rata-rata skor setiap siklus tanam.
+      Skor akhir merupakan rata-rata skor dari seluruh siklus tersebut.
     `;
   }
 
@@ -1248,11 +1244,7 @@ function tampilkanHasilAnalisis(
     </p>
 
     <p class="disclaimer">
-      Skor akhir merupakan rata-rata skor setiap siklus historis.
-      Penilaian menggunakan suhu, kelembapan relatif, dan curah
-      hujan dengan bobot masing-masing 35%, 25%, dan 40%.
-      Ambang batas merupakan parameter kerja yang perlu divalidasi
-      menggunakan literatur ilmiah.
+      Skor akhir merupakan rata-rata skor setiap siklus historis. Penilaian menggunakan suhu (35%), kelembapan relatif (25%), dan curah hujan (40%). Kelas S1 berarti sangat sesuai, S2 cukup sesuai, S3 sesuai marginal, dan N tidak sesuai berdasarkan rentang acuan yang digunakan. Informasi tanah dan elevasi ditampilkan terpisah dan tidak masuk ke dalam skor kesesuaian iklim.
     </p>
   `;
 
