@@ -33,7 +33,7 @@
       <div class="recommendation-hero-content">
         <span class="recommendation-eyebrow">AGROMATCH — PLANTING SIMULATION</span>
         <h1>Menentukan Waktu,<br><em>Memahami Kebutuhan Air.</em></h1>
-        <p>Temukan waktu tanam potensial berdasarkan simulasi kebutuhan air tanaman dan kondisi iklim historis di wilayah Jawa Barat.</p>
+        <p>Temukan waktu tanam yang berpotensi memiliki defisit iklim lebih rendah dengan membandingkan perkiraan kebutuhan air tanaman dan curah hujan historis di Jawa Barat.</p>
         <a href="#form-rekomendasi" class="recommendation-cta">Cari Rekomendasi <span>↘</span></a>
       </div>
       <div class="recommendation-hero-image">
@@ -47,7 +47,7 @@
     <section class="recommendation-intro">
       <span class="eyebrow">01 / INPUT SIMULASI</span>
       <h2>Temukan periode tanam potensial.</h2>
-      <p>Pilih wilayah dan komoditas untuk melihat hasil simulasi berdasarkan data iklim historis.</p>
+      <p>Pilih wilayah dan komoditas. AgroMatch akan membandingkan beberapa tanggal mulai tanam berdasarkan data iklim historis.</p>
     </section>
 
     <form id="form-rekomendasi" class="recommendation-form">
@@ -225,7 +225,8 @@
                         </p>
                     </div>
 
-                    <h3>Ringkasan Kebutuhan Air dan Iklim</h3>
+                    <h3>Ringkasan Kebutuhan Air dan Curah Hujan</h3>
+                    <p>ETc adalah perkiraan kebutuhan air tanaman selama siklus pertumbuhan. Defisit iklim menunjukkan bagian kebutuhan tersebut yang tidak tertutupi oleh curah hujan dalam perhitungan sederhana.</p>
 
                     <div class="detail-hasil">
 
@@ -287,8 +288,7 @@
                     <h3>5 Alternatif Waktu Tanam</h3>
 
                     <p>
-                        Alternatif diurutkan berdasarkan nilai
-                        defisit iklim rata-rata terendah.
+                        Alternatif diurutkan dari perkiraan defisit iklim rata-rata paling rendah. DOY (Day of Year) adalah nomor urut hari dalam satu tahun; tanggal kalender juga ditampilkan pada kolom waktu tanam.
                     </p>
 
                     <div class="tabel-alternatif">
@@ -297,11 +297,11 @@
                                 <tr>
                                     <th>Peringkat</th>
                                     <th>Waktu Tanam</th>
-                                    <th>DOY</th>
-                                    <th>ETc (mm)</th>
-                                    <th>Hujan (mm)</th>
-                                    <th>Defisit (mm)</th>
-                                    <th>Hari Defisit</th>
+                                    <th>Hari ke- dalam setahun (DOY)</th>
+                                    <th>Kebutuhan air tanaman/ETc (mm)</th>
+                                    <th>Curah hujan (mm)</th>
+                                    <th>Perkiraan defisit iklim (mm)</th>
+                                    <th>Hari dengan defisit</th>
                                 </tr>
                             </thead>
 
