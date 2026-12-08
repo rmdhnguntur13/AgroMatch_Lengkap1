@@ -40,8 +40,7 @@
     </h1>
 
     <p>
-      Eksplorasi data iklim historis Jawa Barat untuk memahami
-      karakteristik lingkungan dan mendukung keputusan pertanian.
+      Lihat apakah suhu, kelembapan, dan curah hujan historis suatu wilayah berada dalam rentang acuan tanaman. Informasi tanah dan elevasi ditampilkan sebagai data pendukung.
     </p>
 
     <a href="#form-analisis" class="editorial-cta">
@@ -92,7 +91,7 @@
         <div>
           <span class="eyebrow">01 / INPUT</span>
           <h2>Mulai Analisis</h2>
-          <p>Pilih wilayah, komoditas, dan waktu mulai tanam.</p>
+          <p>Pilih wilayah, komoditas, dan tanggal awal tanam. Tanggal dan bulan ini akan dibandingkan pada setiap tahun dalam data historis.</p>
         </div>
       </div>
 
@@ -149,6 +148,7 @@
         <div class="field">
           <label for="tanggal-tanam">Tanggal Mulai Tanam</label>
           <input type="date" id="tanggal-tanam" name="tanggal-tanam" required>
+          <small class="muted">Tanggal dan bulan yang dipilih diterapkan pada siklus tanam di setiap tahun historis.</small>
         </div>
 
         <button class="button primary full-width" type="submit">
@@ -164,8 +164,8 @@
       <div class="analysis-section-heading">
         <div>
           <span class="eyebrow">02 / HASIL</span>
-          <h2>Hasil Penelusuran</h2>
-          <p>Informasi ketersediaan data iklim berdasarkan pilihanmu.</p>
+          <h2>Hasil Analisis Kesesuaian Iklim</h2>
+          <p>Skor menunjukkan kesesuaian suhu, kelembapan, dan curah hujan selama siklus pertumbuhan tanaman.</p>
         </div>
       </div>
 
@@ -189,10 +189,7 @@
       <div id="faktor-analisis" class="factor-list"></div>
 
       <p class="disclaimer">
-        Hasil analisis merupakan penilaian awal kesesuaian agroklimat
-  berdasarkan data iklim historis, parameter tanaman, serta
-  informasi umum tanah dan elevasi wilayah. Hasil belum
-  menggantikan verifikasi kondisi lahan secara langsung..
+        Skor kesesuaian dihitung dari suhu, kelembapan relatif, dan curah hujan. Informasi jenis tanah dan elevasi ditampilkan terpisah sebagai gambaran umum wilayah, bukan bagian dari skor. Hasil ini merupakan penilaian awal dan belum menggantikan pemeriksaan kondisi lahan secara langsung.
       </p>
 
     </section>
@@ -204,7 +201,7 @@
         <div>
           <span class="eyebrow">DATABASE AGROMATCH</span>
           <h2>Parameter Iklim</h2>
-          <p>Variabel lingkungan yang digunakan dalam penelusuran data.</p>
+          <p>Data iklim yang ditampilkan. Skor kesesuaian menggunakan suhu, kelembapan relatif, dan curah hujan.</p>
         </div>
       </div>
 
